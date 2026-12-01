@@ -1,56 +1,56 @@
 {
-  "market_summary": "The completed US equity session is constructive but selective, based on 1522 articles from Yahoo Finance, TradingView, The Motley Fool, Seeking Alpha, BigGo Finance. The dominant theme is macro, with 608 macro items, 491 company items, 369 industry items, and 54 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from oil/energy, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (124), inflation (103), oil/energy (87), growth/jobs (26). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is constructive but selective: 261 positive, 124 negative, and 1137 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The pre-market setup is constructive but selective, based on 1788 articles from Yahoo Finance, TradingView, kalkine.ca, BigGo Finance, The Motley Fool. The dominant theme is macro, with 676 macro items, 617 company items, 422 industry items, and 73 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (157), inflation (103), oil/energy (79), growth/jobs (32). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is constructive but selective: 283 positive, 172 negative, and 1333 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Traders Trim Fed Rate Hike Bets for 2027",
-      "summary": "Traders Trim Fed Rate Hike Bets for 2027 Wisevoter",
-      "impact_score": 84.0,
-      "sentiment_score": -0.26
-    },
-    {
-      "title": "Oil prices are again rising - here’s why - BNN Bloomberg",
-      "summary": "Oil prices are again rising - here’s why BNN Bloomberg",
-      "impact_score": 80.2,
+      "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - CNBC",
+      "summary": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets CNBC",
+      "impact_score": 80.3,
       "sentiment_score": 0.35
     },
     {
-      "title": "Oil Futures Pick Up as Middle East Tensions Persist",
-      "summary": "Oil Futures Pick Up as Middle East Tensions Persist WSJ",
-      "impact_score": 80.2,
-      "sentiment_score": 0.03
+      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
+      "impact_score": 79.8,
+      "sentiment_score": 0.35
     },
     {
-      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+      "title": "U.S. crude oil posts biggest monthly loss since March 2020",
+      "summary": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
+      "impact_score": 79.6,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Gold heads for third monthly drop on higher dollar, rate-hike bets - CNBC",
+      "summary": "Gold heads for third monthly drop on higher dollar, rate-hike bets CNBC",
       "impact_score": 79.2,
       "sentiment_score": -0.35
     },
     {
-      "title": "Ringgit Expected To Trade Around 4.13 As Fed Rate Hike Looms",
-      "summary": "Ringgit Expected To Trade Around 4.13 As Fed Rate Hike Looms BusinessToday Malaysia",
-      "impact_score": 79.2,
-      "sentiment_score": -0.55
+      "title": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting - Bloomberg.com",
+      "summary": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting Bloomberg.com",
+      "impact_score": 78.7,
+      "sentiment_score": -0.35
     },
     {
-      "title": "Viper Energy: Acquisitions Boost Oil Production To Over 70,000 Barrels Per Day",
-      "summary": "Viper Energy: Acquisitions Boost Oil Production To Over 70,000 Barrels Per Day Seeking Alpha",
-      "impact_score": 78.2,
+      "title": "Ninepoint's Nuttall explains why he prefers Canadian oil and energy stocks over U.S. peers",
+      "summary": "Ninepoint's Nuttall explains why he prefers Canadian oil and energy stocks over U.S. peers CNBC",
+      "impact_score": 78.6,
       "sentiment_score": 0.03
     },
     {
-      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth - CNBC",
-      "summary": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth CNBC",
-      "impact_score": 76.3,
+      "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+      "summary": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
+      "impact_score": 78.0,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Northern Oil & Gas (NOG) Gains From Rising Oil Prices and Stronger Well Activity - Yahoo Finance Singapore",
+      "summary": "Northern Oil & Gas (NOG) Gains From Rising Oil Prices and Stronger Well Activity Yahoo Finance Singapore",
+      "impact_score": 74.9,
       "sentiment_score": 0.35
-    },
-    {
-      "title": "Nvidia Stock Has Swung 5% or More in a Single Day 5 Times in November. Here's How Big a Position I Think Makes Sense.",
-      "summary": "Nvidia Stock Has Swung 5% or More in a Single Day 5 Times in November. Here's How Big a Position I Think Makes Sense. Yahoo Finance",
-      "impact_score": 75.6,
-      "sentiment_score": 0.03
     }
   ],
-  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: oil/energy, Fed/rates, inflation, growth/jobs"
+  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
 }
