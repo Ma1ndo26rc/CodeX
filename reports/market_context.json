@@ -1,13 +1,37 @@
 {
-  "market_summary": "The pre-market setup is constructive but selective, based on 1788 articles from Yahoo Finance, TradingView, kalkine.ca, BigGo Finance, The Motley Fool. The dominant theme is macro, with 676 macro items, 617 company items, 422 industry items, and 73 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (157), inflation (103), oil/energy (79), growth/jobs (32). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is constructive but selective: 283 positive, 172 negative, and 1333 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The completed US equity session is constructive but selective, based on 1706 articles from Yahoo Finance, TradingView, The Motley Fool, BigGo Finance, Yahoo! Finance Canada. The dominant theme is macro, with 704 macro items, 545 company items, 400 industry items, and 57 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (182), inflation (94), oil/energy (88), growth/jobs (37). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is constructive but selective: 257 positive, 156 negative, and 1293 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - CNBC",
-      "summary": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets CNBC",
-      "impact_score": 80.3,
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+      "impact_score": 87.4,
+      "sentiment_score": -0.8
+    },
+    {
+      "title": "Wall St futures gain as AI stocks extend recovery",
+      "summary": "Wall St futures gain as AI stocks extend recovery Reuters",
+      "impact_score": 81.5,
+      "sentiment_score": 0.16
+    },
+    {
+      "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate-Hike Expectations - WSJ",
+      "summary": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate-Hike Expectations WSJ",
+      "impact_score": 80.6,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Oil gains more than $1 as Mideast disruptions counter supply glut concern - Reuters",
+      "summary": "Oil gains more than $1 as Mideast disruptions counter supply glut concern Reuters",
+      "impact_score": 80.5,
       "sentiment_score": 0.35
+    },
+    {
+      "title": "Treasury Yields Rise as Investors Await Key US Jobs Data",
+      "summary": "Treasury Yields Rise as Investors Await Key US Jobs Data BeritaJejaring.co.id",
+      "impact_score": 80.5,
+      "sentiment_score": 0.03
     },
     {
       "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
@@ -22,34 +46,10 @@
       "sentiment_score": -0.35
     },
     {
-      "title": "Gold heads for third monthly drop on higher dollar, rate-hike bets - CNBC",
-      "summary": "Gold heads for third monthly drop on higher dollar, rate-hike bets CNBC",
+      "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions - CNBC",
+      "summary": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions CNBC",
       "impact_score": 79.2,
       "sentiment_score": -0.35
-    },
-    {
-      "title": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting - Bloomberg.com",
-      "summary": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting Bloomberg.com",
-      "impact_score": 78.7,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Ninepoint's Nuttall explains why he prefers Canadian oil and energy stocks over U.S. peers",
-      "summary": "Ninepoint's Nuttall explains why he prefers Canadian oil and energy stocks over U.S. peers CNBC",
-      "impact_score": 78.6,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
-      "summary": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
-      "impact_score": 78.0,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "Northern Oil & Gas (NOG) Gains From Rising Oil Prices and Stronger Well Activity - Yahoo Finance Singapore",
-      "summary": "Northern Oil & Gas (NOG) Gains From Rising Oil Prices and Stronger Well Activity Yahoo Finance Singapore",
-      "impact_score": 74.9,
-      "sentiment_score": 0.35
     }
   ],
   "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
