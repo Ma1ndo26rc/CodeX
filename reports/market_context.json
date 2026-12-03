@@ -1,55 +1,55 @@
 {
-  "market_summary": "The completed US equity session is constructive but selective, based on 1523 articles from Yahoo Finance, TradingView, The Motley Fool, CNBC Markets, Benzinga. The dominant theme is macro, with 656 macro items, 434 company items, 374 industry items, and 59 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (213), oil/energy (108), inflation (86), growth/jobs (35). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is constructive but selective: 204 positive, 158 negative, and 1161 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The pre-market setup is mixed and wait-and-see, based on 1616 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, CNBC Markets. The dominant theme is macro, with 675 macro items, 446 company items, 428 industry items, and 67 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (176), oil/energy (84), inflation (76), growth/jobs (39). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is mixed and wait-and-see: 213 positive, 212 negative, and 1191 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Watch Huang Makes Surprise Appearance at Nvidia GTC Event in Washington",
-      "summary": "Watch Huang Makes Surprise Appearance at Nvidia GTC Event in Washington Bloomberg.com",
-      "impact_score": 86.0,
-      "sentiment_score": -0.03
-    },
-    {
-      "title": "Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027 - Bloomberg.com",
-      "summary": "Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027 Bloomberg.com",
-      "impact_score": 80.7,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
-      "summary": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data WSJ",
-      "impact_score": 80.6,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-      "summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
-      "impact_score": 80.1,
-      "sentiment_score": -0.2
-    },
-    {
-      "title": "Gold Recovers from Early Losses as Markets Price In Further Federal Reserve Rate Increases - Yahoo Finance UK",
-      "summary": "Gold Recovers from Early Losses as Markets Price In Further Federal Reserve Rate Increases Yahoo Finance UK",
-      "impact_score": 79.4,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
-      "summary": "Mortgage rates fell last week, but it wasn't enough to spur demand, especially in refinances. Borrowers continue to seek savings in adjustable-rate loans.",
-      "impact_score": 79.2,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-      "impact_score": 78.1,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
-      "summary": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
-      "impact_score": 77.2,
+      "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ",
+      "summary": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects WSJ",
+      "impact_score": 79.7,
       "sentiment_score": 0.35
+    },
+    {
+      "title": "Genie Energy Ltd. Announces Investor Presentation Release on December 3, 2026",
+      "summary": "Genie Energy Ltd. Announces Investor Presentation Release on December 3, 2026 Nasdaq",
+      "impact_score": 78.8,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Meta starts selling $299 Muse Charm AI device",
+      "summary": "Meta starts selling $299 Muse Charm AI device Reuters",
+      "impact_score": 78.1,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions - WSJ",
+      "summary": "Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions WSJ",
+      "impact_score": 78.0,
+      "sentiment_score": 0.35
+    },
+    {
+      "title": "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027? - Yahoo Finance",
+      "summary": "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027? Yahoo Finance",
+      "impact_score": 75.4,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "This is the most common move investors make when the stock markets swing",
+      "summary": "Investors have kept a close eye on their portfolios this year, with 24% monitoring their investments daily — double last year’s rate, a Fidelity survey finds.",
+      "impact_score": 75.4,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Nvidia-Backed Baseten Raises $3 Billion to Help Firms Run AI",
+      "summary": "Nvidia-Backed Baseten Raises $3 Billion to Help Firms Run AI Bloomberg.com",
+      "impact_score": 75.1,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
+      "summary": "Despite concerns about an AI bubble, billionaires are ramping up their bets on stocks and infrastructure, according to a new survey of 111 billionaires by UBS.",
+      "impact_score": 74.6,
+      "sentiment_score": -0.35
     }
   ],
   "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
