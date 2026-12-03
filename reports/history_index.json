@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-02T17:21:39.784123+00:00",
+  "generated_at": "2026-12-03T15:14:48.433309+00:00",
   "reports": [
+    {
+      "date": "2026-12-03",
+      "report_type": "premarket",
+      "report_label": "Pre-Market Brief",
+      "generated_at": "2026-12-03T15:14:44.437293+00:00",
+      "market_session": "US Pre-Market",
+      "source_window": "Previous 24 hours through the pre-market cutoff",
+      "data_freshness_warning": false,
+      "file": "history/2026-12-03-premarket.json",
+      "dynamic_headline": "oil/energy leads a cautious to risk-off pre-market setup.",
+      "dynamic_headline_zh": "",
+      "market_summary": "The pre-market setup is cautious to risk-off, based on 1670 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, Yahoo! Finance Canada. The dominant theme is macro, with 654 macro items, 499 company items, 447 industry items, and 70 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+      "market_summary_zh": "",
+      "event_count": 10,
+      "avg_impact": 71.8
+    },
     {
       "date": "2026-12-02",
       "report_type": "close",
