@@ -1,56 +1,56 @@
 {
-  "market_summary": "The pre-market setup is mixed and wait-and-see, based on 1616 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, CNBC Markets. The dominant theme is macro, with 675 macro items, 446 company items, 428 industry items, and 67 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (176), oil/energy (84), inflation (76), growth/jobs (39). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is mixed and wait-and-see: 213 positive, 212 negative, and 1191 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The completed US equity session is mixed and wait-and-see, based on 1135 articles from Yahoo Finance, Nasdaq, The Motley Fool, CNBC Markets, TradingView. The dominant theme is company, with 385 macro items, 419 company items, 300 industry items, and 31 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from oil/energy, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (35), growth/jobs (24), inflation (12), oil/energy (9). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is mixed and wait-and-see: 143 positive, 135 negative, and 857 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ",
-      "summary": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects WSJ",
-      "impact_score": 79.7,
-      "sentiment_score": 0.35
+      "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+      "summary": "Wall Street ends mixed after US senators grill Nvidia CEO Reuters",
+      "impact_score": 88.0,
+      "sentiment_score": -0.11
     },
     {
-      "title": "Genie Energy Ltd. Announces Investor Presentation Release on December 3, 2026",
-      "summary": "Genie Energy Ltd. Announces Investor Presentation Release on December 3, 2026 Nasdaq",
-      "impact_score": 78.8,
+      "title": "How Warren Buffett’s stock-selection strategy can live forever",
+      "summary": "Researchers have discovered an investment formula that matches Berkshire Hathaway’s long-term return",
+      "impact_score": 77.4,
       "sentiment_score": 0.03
     },
     {
-      "title": "Meta starts selling $299 Muse Charm AI device",
-      "summary": "Meta starts selling $299 Muse Charm AI device Reuters",
-      "impact_score": 78.1,
+      "title": "Tesla Annual Meeting 2026: What to Expect on a SpaceX Merger and TSLA Stock",
+      "summary": "Tesla Annual Meeting 2026: What to Expect on a SpaceX Merger and TSLA Stock Barron's",
+      "impact_score": 76.9,
       "sentiment_score": 0.03
     },
     {
-      "title": "Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions - WSJ",
-      "summary": "Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions WSJ",
-      "impact_score": 78.0,
+      "title": "Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now - Yahoo Finance",
+      "summary": "Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now Yahoo Finance",
+      "impact_score": 76.5,
       "sentiment_score": 0.35
     },
     {
-      "title": "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027? - Yahoo Finance",
-      "summary": "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027? Yahoo Finance",
-      "impact_score": 75.4,
+      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+      "summary": "Data from Black Friday shows that AI agent purchases accounted for just \"a sliver\" of total sales.",
+      "impact_score": 76.3,
+      "sentiment_score": 0.35
+    },
+    {
+      "title": "The big November jobs report will be released Friday. Here's what to expect",
+      "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+      "impact_score": 74.7,
+      "sentiment_score": 0.16
+    },
+    {
+      "title": "Bitcoin drops 12% as quantum security worries grow",
+      "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+      "impact_score": 73.7,
       "sentiment_score": -0.35
     },
     {
-      "title": "This is the most common move investors make when the stock markets swing",
-      "summary": "Investors have kept a close eye on their portfolios this year, with 24% monitoring their investments daily — double last year’s rate, a Fidelity survey finds.",
-      "impact_score": 75.4,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "Nvidia-Backed Baseten Raises $3 Billion to Help Firms Run AI",
-      "summary": "Nvidia-Backed Baseten Raises $3 Billion to Help Firms Run AI Bloomberg.com",
-      "impact_score": 75.1,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
-      "summary": "Despite concerns about an AI bubble, billionaires are ramping up their bets on stocks and infrastructure, according to a new survey of 111 billionaires by UBS.",
-      "impact_score": 74.6,
+      "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
+      "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+      "impact_score": 73.0,
       "sentiment_score": -0.35
     }
   ],
-  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
+  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: oil/energy, growth/jobs, Fed/rates, tariffs/policy"
 }
