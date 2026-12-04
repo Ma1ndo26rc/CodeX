@@ -1,56 +1,56 @@
 {
-  "market_summary": "The completed US equity session is mixed and wait-and-see, based on 1281 articles from Nasdaq, Yahoo Finance, TradingView, kalkine.ca, CNBC Markets. The dominant theme is macro, with 543 macro items, 373 company items, 314 industry items, and 51 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (117), inflation (85), oil/energy (85), growth/jobs (37). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is mixed and wait-and-see: 143 positive, 154 negative, and 984 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The pre-market setup is cautious to risk-off, based on 1828 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, 24/7 Wall St.. The dominant theme is macro, with 756 macro items, 608 company items, 389 industry items, and 75 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (207), growth/jobs (119), inflation (96), oil/energy (91). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is cautious to risk-off: 202 positive, 315 negative, and 1311 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Oil extends decline as rising US inventories offset Middle East disruptions",
-      "summary": "Oil extends decline as rising US inventories offset Middle East disruptions Reuters",
-      "impact_score": 80.9,
+      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+      "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
+      "impact_score": 87.2,
+      "sentiment_score": -0.55
+    },
+    {
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+      "impact_score": 83.9,
       "sentiment_score": -0.2
     },
     {
-      "title": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report - WSJ",
-      "summary": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report WSJ",
+      "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets - Bloomberg.com",
+      "summary": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets Bloomberg.com",
+      "impact_score": 82.7,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
+      "impact_score": 81.2,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters",
+      "summary": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike Reuters",
+      "impact_score": 81.0,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss - WSJ",
+      "summary": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss WSJ",
       "impact_score": 80.6,
       "sentiment_score": -0.35
     },
     {
-      "title": "Trump says he spoke with Fed Chair Warsh about strong US economy - Reuters",
-      "summary": "Trump says he spoke with Fed Chair Warsh about strong US economy Reuters",
-      "impact_score": 80.1,
-      "sentiment_score": 0.35
+      "title": "Bank of America Just Cut Its Oklo Price Target by 50%. Here's Why It Still Rates the Nuclear Stock a Buy. - Yahoo Finance",
+      "summary": "Bank of America Just Cut Its Oklo Price Target by 50%. Here's Why It Still Rates the Nuclear Stock a Buy. Yahoo Finance",
+      "impact_score": 79.4,
+      "sentiment_score": -0.35
     },
     {
-      "title": "Strong US labor market allows Fed to prioritize inflation control with rate hikes",
-      "summary": "Strong US labor market allows Fed to prioritize inflation control with rate hikes Crypto Briefing",
+      "title": "The AI trade and jobs report push stocks lower: The Investment Committee weighs in - CNBC",
+      "summary": "The AI trade and jobs report push stocks lower: The Investment Committee weighs in CNBC",
       "impact_score": 79.2,
-      "sentiment_score": -0.8
-    },
-    {
-      "title": "What Treasury Yields And AI Credit Markets Can Tell Us About The Rally - Yahoo Finance Singapore",
-      "summary": "What Treasury Yields And AI Credit Markets Can Tell Us About The Rally Yahoo Finance Singapore",
-      "impact_score": 78.5,
-      "sentiment_score": 0.35
-    },
-    {
-      "title": "AI stocks fall on report that OpenAI missed internal revenue targets (ANT:NASDAQ)",
-      "summary": "AI stocks fall on report that OpenAI missed internal revenue targets (ANT:NASDAQ) Seeking Alpha",
-      "impact_score": 76.7,
-      "sentiment_score": -0.16
-    },
-    {
-      "title": "U.S. Treasury yields edge lower before November jobs data and Fed decision",
-      "summary": "U.S. Treasury yields edge lower before November jobs data and Fed decision Traders Union",
-      "impact_score": 75.6,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "Will Sustained Oil Price Strength Boost EOG's Profitability? - Yahoo Finance",
-      "summary": "Will Sustained Oil Price Strength Boost EOG's Profitability? Yahoo Finance",
-      "impact_score": 74.9,
-      "sentiment_score": 0.35
+      "sentiment_score": -0.35
     }
   ],
-  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
+  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, growth/jobs, oil/energy, inflation"
 }
