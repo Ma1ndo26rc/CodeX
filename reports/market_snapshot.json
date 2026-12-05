@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T21:06:35.754644",
+  "as_of": "2026-12-05T03:31:06.239032",
   "items": [
     {
       "name": "SPY",
@@ -20,10 +20,10 @@
     {
       "name": "VIX",
       "symbol": "^VIX",
-      "price": 21.75,
-      "change": 3.29,
-      "change_pct": 17.822,
-      "market_time": 1796417491
+      "price": 21.67,
+      "change": 3.21,
+      "change_pct": 17.389,
+      "market_time": 1796418901
     },
     {
       "name": "10Y Yield",
