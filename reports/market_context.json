@@ -1,19 +1,13 @@
 {
-  "market_summary": "The pre-market setup is cautious to risk-off, based on 1828 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, 24/7 Wall St.. The dominant theme is macro, with 756 macro items, 608 company items, 389 industry items, and 75 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (207), growth/jobs (119), inflation (96), oil/energy (91). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is cautious to risk-off: 202 positive, 315 negative, and 1311 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The completed US equity session is cautious to risk-off, based on 1849 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, kalkine.ca. The dominant theme is macro, with 786 macro items, 586 company items, 403 industry items, and 74 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (200), growth/jobs (107), oil/energy (85), inflation (85). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is cautious to risk-off: 191 positive, 335 negative, and 1323 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-      "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
-      "impact_score": 87.2,
-      "sentiment_score": -0.55
-    },
-    {
-      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-      "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
-      "impact_score": 83.9,
-      "sentiment_score": -0.2
+      "title": "Takeaways from Nvidia CEO Huang's US House testimony",
+      "summary": "Takeaways from Nvidia CEO Huang's US House testimony Reuters",
+      "impact_score": 86.3,
+      "sentiment_score": -0.04
     },
     {
       "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets - Bloomberg.com",
@@ -22,16 +16,10 @@
       "sentiment_score": -0.35
     },
     {
-      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-      "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
-      "impact_score": 81.2,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters",
-      "summary": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike Reuters",
-      "impact_score": 81.0,
-      "sentiment_score": -0.35
+      "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
+      "summary": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs AP News",
+      "impact_score": 81.6,
+      "sentiment_score": -0.41
     },
     {
       "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss - WSJ",
@@ -40,17 +28,29 @@
       "sentiment_score": -0.35
     },
     {
-      "title": "Bank of America Just Cut Its Oklo Price Target by 50%. Here's Why It Still Rates the Nuclear Stock a Buy. - Yahoo Finance",
-      "summary": "Bank of America Just Cut Its Oklo Price Target by 50%. Here's Why It Still Rates the Nuclear Stock a Buy. Yahoo Finance",
-      "impact_score": 79.4,
+      "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss - Yahoo Finance",
+      "summary": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss Yahoo Finance",
+      "impact_score": 80.6,
       "sentiment_score": -0.35
     },
     {
-      "title": "The AI trade and jobs report push stocks lower: The Investment Committee weighs in - CNBC",
-      "summary": "The AI trade and jobs report push stocks lower: The Investment Committee weighs in CNBC",
-      "impact_score": 79.2,
+      "title": "Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis",
+      "summary": "Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis Bloomberg.com",
+      "impact_score": 79.9,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+      "impact_score": 79.8,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+      "impact_score": 79.6,
       "sentiment_score": -0.35
     }
   ],
-  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, growth/jobs, oil/energy, inflation"
+  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, growth/jobs, inflation"
 }
