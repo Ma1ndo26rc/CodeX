@@ -1,56 +1,56 @@
 {
-  "market_summary": "The completed US equity session is cautious to risk-off, based on 1849 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, kalkine.ca. The dominant theme is macro, with 786 macro items, 586 company items, 403 industry items, and 74 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (200), growth/jobs (107), oil/energy (85), inflation (85). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is cautious to risk-off: 191 positive, 335 negative, and 1323 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The pre-market setup is cautious to risk-off, based on 1891 articles from Yahoo Finance, Nasdaq, kalkine.ca, TradingView, Amazon Web Services (AWS). The dominant theme is macro, with 767 macro items, 663 company items, 389 industry items, and 72 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (235), inflation (105), oil/energy (74), growth/jobs (43). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is cautious to risk-off: 206 positive, 275 negative, and 1410 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Takeaways from Nvidia CEO Huang's US House testimony",
-      "summary": "Takeaways from Nvidia CEO Huang's US House testimony Reuters",
-      "impact_score": 86.3,
-      "sentiment_score": -0.04
-    },
-    {
-      "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets - Bloomberg.com",
-      "summary": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets Bloomberg.com",
-      "impact_score": 82.7,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
-      "summary": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs AP News",
-      "impact_score": 81.6,
-      "sentiment_score": -0.41
-    },
-    {
-      "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss - WSJ",
-      "summary": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss WSJ",
-      "impact_score": 80.6,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss - Yahoo Finance",
-      "summary": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss Yahoo Finance",
-      "impact_score": 80.6,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis",
-      "summary": "Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis Bloomberg.com",
-      "impact_score": 79.9,
+      "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
+      "summary": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows AP News",
+      "impact_score": 84.4,
       "sentiment_score": 0.03
     },
     {
-      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-      "impact_score": 79.8,
+      "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters",
+      "summary": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed Reuters",
+      "impact_score": 83.0,
       "sentiment_score": -0.35
     },
     {
-      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-      "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
-      "impact_score": 79.6,
+      "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+      "summary": "Oil extends decline as surplus concern outweighs Hormuz shipping risk Reuters",
+      "impact_score": 81.5,
+      "sentiment_score": -0.2
+    },
+    {
+      "title": "Rupee draws support from lower oil, softer dollar; traders track inflows",
+      "summary": "Rupee draws support from lower oil, softer dollar; traders track inflows Reuters",
+      "impact_score": 81.0,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
+      "summary": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall Reuters",
+      "impact_score": 80.8,
+      "sentiment_score": -0.16
+    },
+    {
+      "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+      "summary": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
+      "impact_score": 80.0,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
+      "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said.",
+      "impact_score": 79.4,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap - Bloomberg.com",
+      "summary": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap Bloomberg.com",
+      "impact_score": 79.1,
       "sentiment_score": -0.35
     }
   ],
-  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, growth/jobs, inflation"
+  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
 }
