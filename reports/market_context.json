@@ -1,54 +1,54 @@
 {
-  "market_summary": "The completed US equity session is cautious to risk-off, based on 1886 articles from Yahoo Finance, Nasdaq, TradingView, kalkine.ca, Amazon Web Services (AWS). The dominant theme is macro, with 744 macro items, 675 company items, 392 industry items, and 75 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (232), inflation (100), oil/energy (85), growth/jobs (35). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is cautious to risk-off: 204 positive, 272 negative, and 1410 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The pre-market setup is mixed and wait-and-see, based on 1807 articles from Yahoo Finance, Nasdaq, kalkine.ca, TradingView, Yahoo! Finance Canada. The dominant theme is macro, with 743 macro items, 605 company items, 396 industry items, and 63 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (240), inflation (124), oil/energy (110), growth/jobs (24). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is mixed and wait-and-see: 180 positive, 215 negative, and 1412 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "U.S. Treasury Yields Little Changed as Market Ponders Fed’s Rate Path Beyond Expected Hike",
-      "summary": "U.S. Treasury Yields Little Changed as Market Ponders Fed’s Rate Path Beyond Expected Hike WSJ",
-      "impact_score": 96.5,
-      "sentiment_score": 0.03
+      "title": "Gold edges down as traders brace for Fed's final rate decision of the year - Reuters",
+      "summary": "Gold edges down as traders brace for Fed's final rate decision of the year Reuters",
+      "impact_score": 83.0,
+      "sentiment_score": -0.35
     },
     {
-      "title": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap",
-      "summary": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap Bloomberg.com",
-      "impact_score": 93.1,
-      "sentiment_score": -0.08
-    },
-    {
-      "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters",
-      "summary": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed Reuters",
+      "title": "Gold edges down as traders brace for Fed's final rate decision of the year - CNBC",
+      "summary": "Gold edges down as traders brace for Fed's final rate decision of the year CNBC",
       "impact_score": 83.0,
       "sentiment_score": -0.35
     },
     {
       "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates - Bloomberg.com",
       "summary": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates Bloomberg.com",
+      "impact_score": 82.7,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027",
+      "summary": "1 Metric That Makes Nvidia a Screaming Buy for 2027 Nasdaq",
+      "impact_score": 81.5,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut - Bloomberg.com",
+      "summary": "Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut Bloomberg.com",
       "impact_score": 80.7,
       "sentiment_score": -0.35
     },
     {
-      "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-      "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent The Sun Chronicle",
+      "title": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall - WSJ",
+      "summary": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall WSJ",
+      "impact_score": 80.6,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Fed expected to raise interest rates again as inflation stays above target",
+      "summary": "Fed expected to raise interest rates again as inflation stays above target KSNV",
+      "impact_score": 80.4,
+      "sentiment_score": -0.05
+    },
+    {
+      "title": "Amazon testing four-legged delivery robots in Austin",
+      "summary": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
       "impact_score": 79.2,
-      "sentiment_score": -0.8
-    },
-    {
-      "title": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap - Bloomberg.com",
-      "summary": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap Bloomberg.com",
-      "impact_score": 79.1,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
-      "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said.",
-      "impact_score": 77.4,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&P, Nasdaq - Yahoo Finance",
-      "summary": "Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&P, Nasdaq Yahoo Finance",
-      "impact_score": 77.4,
       "sentiment_score": -0.35
     }
   ],
