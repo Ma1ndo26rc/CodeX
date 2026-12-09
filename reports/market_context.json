@@ -1,8 +1,44 @@
 {
-  "market_summary": "The pre-market setup is mixed and wait-and-see, based on 1807 articles from Yahoo Finance, Nasdaq, kalkine.ca, TradingView, Yahoo! Finance Canada. The dominant theme is macro, with 743 macro items, 605 company items, 396 industry items, and 63 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (240), inflation (124), oil/energy (110), growth/jobs (24). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is mixed and wait-and-see: 180 positive, 215 negative, and 1412 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The completed US equity session is cautious to risk-off, based on 1914 articles from Yahoo Finance, Nasdaq, TradingView, kalkine.ca, BigGo Finance. The dominant theme is macro, with 803 macro items, 633 company items, 412 industry items, and 66 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (258), oil/energy (117), inflation (112), growth/jobs (30). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is cautious to risk-off: 209 positive, 252 negative, and 1453 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
+    {
+      "title": "Nvidia Faces Fresh Scrutiny Over Alleged Chip Smuggling",
+      "summary": "Nvidia Faces Fresh Scrutiny Over Alleged Chip Smuggling Bloomberg",
+      "impact_score": 87.7,
+      "sentiment_score": -0.03
+    },
+    {
+      "title": "Wall Street sees the Fed walking a tightrope on rates after hikes",
+      "summary": "Wall Street sees the Fed walking a tightrope on rates after hikes Reuters",
+      "impact_score": 86.1,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Watch Federal Reserve Seen Hiking Rates",
+      "summary": "Watch Federal Reserve Seen Hiking Rates Bloomberg",
+      "impact_score": 85.8,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
+      "summary": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision Bloomberg",
+      "impact_score": 85.5,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+      "summary": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+      "impact_score": 85.0,
+      "sentiment_score": -0.4
+    },
+    {
+      "title": "Trump presses Federal Reserve to cut interest rates",
+      "summary": "Trump presses Federal Reserve to cut interest rates Ticker News",
+      "impact_score": 83.8,
+      "sentiment_score": -0.03
+    },
     {
       "title": "Gold edges down as traders brace for Fed's final rate decision of the year - Reuters",
       "summary": "Gold edges down as traders brace for Fed's final rate decision of the year Reuters",
@@ -10,45 +46,9 @@
       "sentiment_score": -0.35
     },
     {
-      "title": "Gold edges down as traders brace for Fed's final rate decision of the year - CNBC",
-      "summary": "Gold edges down as traders brace for Fed's final rate decision of the year CNBC",
-      "impact_score": 83.0,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates - Bloomberg.com",
-      "summary": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates Bloomberg.com",
+      "title": "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors - Bloomberg",
+      "summary": "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors Bloomberg",
       "impact_score": 82.7,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027",
-      "summary": "1 Metric That Makes Nvidia a Screaming Buy for 2027 Nasdaq",
-      "impact_score": 81.5,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut - Bloomberg.com",
-      "summary": "Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut Bloomberg.com",
-      "impact_score": 80.7,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall - WSJ",
-      "summary": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall WSJ",
-      "impact_score": 80.6,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Fed expected to raise interest rates again as inflation stays above target",
-      "summary": "Fed expected to raise interest rates again as inflation stays above target KSNV",
-      "impact_score": 80.4,
-      "sentiment_score": -0.05
-    },
-    {
-      "title": "Amazon testing four-legged delivery robots in Austin",
-      "summary": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
-      "impact_score": 79.2,
       "sentiment_score": -0.35
     }
   ],
