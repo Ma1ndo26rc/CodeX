@@ -1,23 +1,23 @@
 {
-  "market_summary": "The pre-market setup is cautious to risk-off, based on 1855 articles from Yahoo Finance, Nasdaq, Seeking Alpha, Bloomberg.com, The Motley Fool. The dominant theme is macro, with 902 macro items, 449 company items, 405 industry items, and 99 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (289), inflation (175), oil/energy (77), growth/jobs (35). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is cautious to risk-off: 160 positive, 303 negative, and 1392 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The completed US equity session is cautious to risk-off, based on 1838 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, Seeking Alpha. The dominant theme is macro, with 849 macro items, 502 company items, 401 industry items, and 86 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (287), inflation (166), oil/energy (102), growth/jobs (22). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is cautious to risk-off: 147 positive, 301 negative, and 1390 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
-      "summary": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data WSJ",
-      "impact_score": 82.6,
-      "sentiment_score": -0.35
+      "title": "European shares hit two-week low as energy and banks lead selloff",
+      "summary": "European shares hit two-week low as energy and banks lead selloff Reuters",
+      "impact_score": 84.5,
+      "sentiment_score": -0.55
     },
     {
-      "title": "IT, Reliance lead decline as Indian shares fall after US rate hike - Reuters",
-      "summary": "IT, Reliance lead decline as Indian shares fall after US rate hike Reuters",
-      "impact_score": 81.0,
-      "sentiment_score": -0.35
+      "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+      "summary": "Fundstrat’s Tom Lee says investors are wary of buying stocks due to worries about AI financing, a hawkish Federal Reserve, cyberattacks and parallels with 2018.",
+      "impact_score": 83.6,
+      "sentiment_score": -0.55
     },
     {
-      "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs - Reuters",
-      "summary": "Gold set for biggest intraday drop in over one month as Fed outlook weighs Reuters",
+      "title": "Gold heads for weekly loss on firm dollar, Fed tightening outlook - CNBC",
+      "summary": "Gold heads for weekly loss on firm dollar, Fed tightening outlook CNBC",
       "impact_score": 81.0,
       "sentiment_score": -0.35
     },
@@ -28,29 +28,29 @@
       "sentiment_score": -0.35
     },
     {
-      "title": "Indian shares muted as lower crude offsets US rate woes; AI unwind drags Asia",
-      "summary": "Indian shares muted as lower crude offsets US rate woes; AI unwind drags Asia Reuters",
+      "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
+      "summary": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data WSJ",
       "impact_score": 80.6,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
-      "summary": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks Bloomberg.com",
-      "impact_score": 80.4,
-      "sentiment_score": -0.16
-    },
-    {
-      "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-      "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
-      "impact_score": 80.1,
       "sentiment_score": -0.35
     },
     {
-      "title": "Ringgit Opens Flat Against US Dollar as Fed Rate Hike Expectations Strengthen Greenback",
-      "summary": "Ringgit Opens Flat Against US Dollar as Fed Rate Hike Expectations Strengthen Greenback Vocal",
+      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+      "impact_score": 80.2,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
+      "summary": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets Fort Worth Star-Telegram",
       "impact_score": 79.2,
       "sentiment_score": -0.55
+    },
+    {
+      "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs - Reuters",
+      "summary": "Gold set for biggest intraday drop in over one month as Fed outlook weighs Reuters",
+      "impact_score": 79.0,
+      "sentiment_score": -0.35
     }
   ],
-  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, inflation, oil/energy, growth/jobs"
+  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
 }
