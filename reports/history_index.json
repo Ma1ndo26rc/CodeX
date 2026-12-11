@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-11T06:04:35.878132+00:00",
+  "generated_at": "2026-12-11T11:30:05.651906+00:00",
   "reports": [
+    {
+      "date": "2026-12-11",
+      "report_type": "close",
+      "report_label": "Market Close Brief",
+      "generated_at": "2026-12-11T11:30:01.599386+00:00",
+      "market_session": "US Market Close",
+      "source_window": "Previous 24 hours through the market close cutoff",
+      "data_freshness_warning": false,
+      "file": "history/2026-12-11-close.json",
+      "dynamic_headline": "Fed/rates leads a cautious to risk-off completed US equity session.",
+      "dynamic_headline_zh": "",
+      "market_summary": "The completed US equity session is cautious to risk-off, based on 1838 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, Seeking Alpha. The dominant theme is macro, with 849 macro items, 498 company items, 402 industry items, and 89 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+      "market_summary_zh": "",
+      "event_count": 10,
+      "avg_impact": 74.2
+    },
     {
       "date": "2026-12-11",
       "report_type": "premarket",
