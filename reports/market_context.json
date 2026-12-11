@@ -1,56 +1,56 @@
 {
-  "market_summary": "The completed US equity session is mixed and wait-and-see, based on 1905 articles from Yahoo Finance, Nasdaq, TradingView, Yahoo! Finance Canada, The Motley Fool. The dominant theme is macro, with 884 macro items, 564 company items, 389 industry items, and 68 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (349), inflation (111), oil/energy (91), growth/jobs (35). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is mixed and wait-and-see: 222 positive, 262 negative, and 1421 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The pre-market setup is cautious to risk-off, based on 1855 articles from Yahoo Finance, Nasdaq, Seeking Alpha, Bloomberg.com, The Motley Fool. The dominant theme is macro, with 902 macro items, 449 company items, 405 industry items, and 99 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (289), inflation (175), oil/energy (77), growth/jobs (35). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is cautious to risk-off: 160 positive, 303 negative, and 1392 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "US futures sink and global stocks are mixed after the Fed hikes rates",
-      "summary": "US futures sink and global stocks are mixed after the Fed hikes rates LancasterOnline",
-      "impact_score": 88.1,
+      "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
+      "summary": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data WSJ",
+      "impact_score": 82.6,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "IT, Reliance lead decline as Indian shares fall after US rate hike - Reuters",
+      "summary": "IT, Reliance lead decline as Indian shares fall after US rate hike Reuters",
+      "impact_score": 81.0,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs - Reuters",
+      "summary": "Gold set for biggest intraday drop in over one month as Fed outlook weighs Reuters",
+      "impact_score": 81.0,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates - Bloomberg.com",
+      "summary": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates Bloomberg.com",
+      "impact_score": 80.7,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Indian shares muted as lower crude offsets US rate woes; AI unwind drags Asia",
+      "summary": "Indian shares muted as lower crude offsets US rate woes; AI unwind drags Asia Reuters",
+      "impact_score": 80.6,
       "sentiment_score": 0.03
     },
     {
-      "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-      "summary": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
-      "impact_score": 87.1,
+      "title": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
+      "summary": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks Bloomberg.com",
+      "impact_score": 80.4,
+      "sentiment_score": -0.16
+    },
+    {
+      "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+      "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
+      "impact_score": 80.1,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Ringgit Opens Flat Against US Dollar as Fed Rate Hike Expectations Strengthen Greenback",
+      "summary": "Ringgit Opens Flat Against US Dollar as Fed Rate Hike Expectations Strengthen Greenback Vocal",
+      "impact_score": 79.2,
       "sentiment_score": -0.55
-    },
-    {
-      "title": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment",
-      "summary": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment WSJ",
-      "impact_score": 85.6,
-      "sentiment_score": -0.55
-    },
-    {
-      "title": "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours - Reuters",
-      "summary": "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours Reuters",
-      "impact_score": 83.0,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg.com",
-      "summary": "Hong Kong Follows Federal Reserve and Raises Interest Rate Bloomberg.com",
-      "impact_score": 82.7,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-      "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
-      "impact_score": 81.2,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg.com",
-      "summary": "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap Bloomberg.com",
-      "impact_score": 80.7,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Watch US Federal Reserve Raises Benchmark Rate 25 Basis Points - Bloomberg.com",
-      "summary": "Watch US Federal Reserve Raises Benchmark Rate 25 Basis Points Bloomberg.com",
-      "impact_score": 80.7,
-      "sentiment_score": -0.35
     }
   ],
-  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
+  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, inflation, oil/energy, growth/jobs"
 }
