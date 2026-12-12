@@ -1,18 +1,18 @@
 {
-  "market_summary": "The pre-market setup is cautious to risk-off, based on 1769 articles from Yahoo Finance, Nasdaq, Seeking Alpha, The Motley Fool, TradingView. The dominant theme is macro, with 818 macro items, 503 company items, 352 industry items, and 96 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from oil/energy, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (219), oil/energy (157), inflation (152), growth/jobs (26). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is cautious to risk-off: 142 positive, 272 negative, and 1355 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The completed US equity session is cautious to risk-off, based on 1764 articles from Yahoo Finance, Nasdaq, TradingView, Seeking Alpha, The Motley Fool. The dominant theme is macro, with 817 macro items, 510 company items, 351 industry items, and 86 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from oil/energy, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (212), oil/energy (153), inflation (140), growth/jobs (22). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is cautious to risk-off: 140 positive, 266 negative, and 1358 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-      "summary": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
-      "impact_score": 81.2,
-      "sentiment_score": -0.35
+      "title": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027?",
+      "summary": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027? Nasdaq",
+      "impact_score": 84.0,
+      "sentiment_score": -0.1
     },
     {
-      "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss - CNBC",
-      "summary": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss CNBC",
-      "impact_score": 81.2,
+      "title": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss - Reuters",
+      "summary": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss Reuters",
+      "impact_score": 83.0,
       "sentiment_score": -0.35
     },
     {
@@ -22,34 +22,34 @@
       "sentiment_score": -0.35
     },
     {
-      "title": "Treasury Yields Snapshot: December 11, 2026",
-      "summary": "Treasury Yields Snapshot: December 11, 2026 Seeking Alpha",
-      "impact_score": 80.9,
-      "sentiment_score": 0.03
-    },
-    {
       "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
       "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
       "impact_score": 80.2,
       "sentiment_score": -0.35
     },
     {
-      "title": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing",
-      "summary": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing Bloomberg",
-      "impact_score": 79.9,
-      "sentiment_score": 0.03
-    },
-    {
       "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
       "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
-      "impact_score": 79.8,
+      "impact_score": 80.1,
       "sentiment_score": -0.35
     },
     {
-      "title": "How The Fed's Rate Hike Could Affect Wallets In California",
-      "summary": "How The Fed's Rate Hike Could Affect Wallets In California Patch",
-      "impact_score": 79.0,
+      "title": "These 3 Funds (VDC, VB, and VYM) Could Be the Antidote to Another AI Stock Sell-off. Should You Invest?",
+      "summary": "These 3 Funds (VDC, VB, and VYM) Could Be the Antidote to Another AI Stock Sell-off. Should You Invest? Nasdaq",
+      "impact_score": 79.4,
       "sentiment_score": -0.55
+    },
+    {
+      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear - MarketWatch",
+      "summary": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear MarketWatch",
+      "impact_score": 79.2,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
+      "summary": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027 Nasdaq",
+      "impact_score": 79.2,
+      "sentiment_score": 0.03
     }
   ],
   "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: oil/energy, Fed/rates, inflation, growth/jobs"
