@@ -1,56 +1,56 @@
 {
-  "market_summary": "The completed US equity session is cautious to risk-off, based on 1838 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, Seeking Alpha. The dominant theme is macro, with 849 macro items, 502 company items, 401 industry items, and 86 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (287), inflation (166), oil/energy (102), growth/jobs (22). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is cautious to risk-off: 147 positive, 301 negative, and 1390 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The pre-market setup is cautious to risk-off, based on 1769 articles from Yahoo Finance, Nasdaq, Seeking Alpha, The Motley Fool, TradingView. The dominant theme is macro, with 818 macro items, 503 company items, 352 industry items, and 96 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from oil/energy, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (219), oil/energy (157), inflation (152), growth/jobs (26). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is cautious to risk-off: 142 positive, 272 negative, and 1355 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "European shares hit two-week low as energy and banks lead selloff",
-      "summary": "European shares hit two-week low as energy and banks lead selloff Reuters",
-      "impact_score": 84.5,
-      "sentiment_score": -0.55
-    },
-    {
-      "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
-      "summary": "Fundstrat’s Tom Lee says investors are wary of buying stocks due to worries about AI financing, a hawkish Federal Reserve, cyberattacks and parallels with 2018.",
-      "impact_score": 83.6,
-      "sentiment_score": -0.55
-    },
-    {
-      "title": "Gold heads for weekly loss on firm dollar, Fed tightening outlook - CNBC",
-      "summary": "Gold heads for weekly loss on firm dollar, Fed tightening outlook CNBC",
-      "impact_score": 81.0,
+      "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+      "summary": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
+      "impact_score": 81.2,
       "sentiment_score": -0.35
     },
     {
-      "title": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates - Bloomberg.com",
-      "summary": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates Bloomberg.com",
-      "impact_score": 80.7,
+      "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss - CNBC",
+      "summary": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss CNBC",
+      "impact_score": 81.2,
       "sentiment_score": -0.35
     },
     {
-      "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data - WSJ",
-      "summary": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data WSJ",
-      "impact_score": 80.6,
+      "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - BNN Bloomberg",
+      "summary": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now BNN Bloomberg",
+      "impact_score": 81.1,
       "sentiment_score": -0.35
     },
     {
-      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "title": "Treasury Yields Snapshot: December 11, 2026",
+      "summary": "Treasury Yields Snapshot: December 11, 2026 Seeking Alpha",
+      "impact_score": 80.9,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
       "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
       "impact_score": 80.2,
       "sentiment_score": -0.35
     },
     {
-      "title": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
-      "summary": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets Fort Worth Star-Telegram",
-      "impact_score": 79.2,
-      "sentiment_score": -0.55
+      "title": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing",
+      "summary": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing Bloomberg",
+      "impact_score": 79.9,
+      "sentiment_score": 0.03
     },
     {
-      "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs - Reuters",
-      "summary": "Gold set for biggest intraday drop in over one month as Fed outlook weighs Reuters",
-      "impact_score": 79.0,
+      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+      "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
+      "impact_score": 79.8,
       "sentiment_score": -0.35
+    },
+    {
+      "title": "How The Fed's Rate Hike Could Affect Wallets In California",
+      "summary": "How The Fed's Rate Hike Could Affect Wallets In California Patch",
+      "impact_score": 79.0,
+      "sentiment_score": -0.55
     }
   ],
-  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
+  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: oil/energy, Fed/rates, inflation, growth/jobs"
 }
