@@ -1,20 +1,8 @@
 {
-  "market_summary": "The pre-market setup is cautious to risk-off, based on 1824 articles from Yahoo Finance, Nasdaq, TradingView, Seeking Alpha, The Motley Fool. The dominant theme is macro, with 806 macro items, 484 company items, 450 industry items, and 84 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (226), inflation (107), oil/energy (100), growth/jobs (41). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is cautious to risk-off: 192 positive, 246 negative, and 1386 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The completed US equity session is mixed and wait-and-see, based on 1829 articles from Yahoo Finance, Nasdaq, TradingView, Seeking Alpha, The Motley Fool. The dominant theme is macro, with 787 macro items, 502 company items, 461 industry items, and 79 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (221), inflation (123), oil/energy (100), growth/jobs (24). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is mixed and wait-and-see: 192 positive, 216 negative, and 1421 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
-    {
-      "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-      "summary": "Exxon told senators a proposed oil windfall tax would raise fuel costs CNBC",
-      "impact_score": 84.1,
-      "sentiment_score": -0.07
-    },
-    {
-      "title": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next.",
-      "summary": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next. Nasdaq",
-      "impact_score": 84.0,
-      "sentiment_score": 0.03
-    },
     {
       "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
       "summary": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets Reuters",
@@ -22,26 +10,8 @@
       "sentiment_score": -0.35
     },
     {
-      "title": "Bitcoin falls below $47,000 as traders price in more Fed rate hikes - Yahoo Finance",
-      "summary": "Bitcoin falls below $47,000 as traders price in more Fed rate hikes Yahoo Finance",
-      "impact_score": 82.7,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "S&P 500 drops 1.2% after an early gain for U.S. stocks quickly evaporates - BNN Bloomberg",
-      "summary": "S&P 500 drops 1.2% after an early gain for U.S. stocks quickly evaporates BNN Bloomberg",
-      "impact_score": 80.7,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes - Bloomberg.com",
-      "summary": "Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes Bloomberg.com",
-      "impact_score": 80.7,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Hassett Says No Criminal Probe Into Fed’s Cook; Warren Weighs In - Bloomberg",
-      "summary": "Hassett Says No Criminal Probe Into Fed’s Cook; Warren Weighs In Bloomberg",
+      "title": "Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes - Bloomberg",
+      "summary": "Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes Bloomberg",
       "impact_score": 80.7,
       "sentiment_score": -0.35
     },
@@ -50,6 +20,36 @@
       "summary": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh WSJ",
       "impact_score": 80.6,
       "sentiment_score": -0.35
+    },
+    {
+      "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs - CNBC",
+      "summary": "Exxon told senators a proposed oil windfall tax would raise fuel costs CNBC",
+      "impact_score": 79.6,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Gold steadies after nearly 2% drop as investors await US inflation data - CNBC",
+      "summary": "Gold steadies after nearly 2% drop as investors await US inflation data CNBC",
+      "impact_score": 79.2,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+      "summary": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow WSJ",
+      "impact_score": 78.6,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+      "impact_score": 78.6,
+      "sentiment_score": -0.25
+    },
+    {
+      "title": "The economy isn't doing Main Street many favors",
+      "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+      "impact_score": 78.3,
+      "sentiment_score": 0.35
     }
   ],
   "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
