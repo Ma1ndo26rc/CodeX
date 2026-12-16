@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-15T16:01:55.617Z",
+  "generated_at": "2026-12-16T06:04:18.744Z",
   "reports": {
-    "markdown": "../reports/US_STOCK_CLOSE_20261215_160152.md",
-    "pdf": "../reports/US_STOCK_CLOSE_20261215_160152.pdf",
-    "json": "../reports/US_STOCK_CLOSE_20261215_160152.json",
+    "markdown": "../reports/US_STOCK_PREMARKET_20261216_060414.md",
+    "pdf": "../reports/US_STOCK_PREMARKET_20261216_060414.pdf",
+    "json": "../reports/US_STOCK_PREMARKET_20261216_060414.json",
     "latest_json": "../reports/latest.json",
     "premarket_json": "../reports/premarket.json",
     "close_json": "../reports/close.json",
     "standard_json": "../reports/market_analysis.json",
-    "history_count": 232
+    "history_count": 233
   },
   "assets": {
     "market_event_overview": "data/assets/market_event_overview.png"
