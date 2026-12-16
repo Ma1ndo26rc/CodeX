@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-16T09:50:11.658589+00:00",
+  "generated_at": "2026-12-16T21:23:52.179686+00:00",
   "reports": [
+    {
+      "date": "2026-12-16",
+      "report_type": "premarket",
+      "report_label": "Pre-Market Brief",
+      "generated_at": "2026-12-16T21:23:47.695069+00:00",
+      "market_session": "US Pre-Market",
+      "source_window": "Previous 24 hours through the pre-market cutoff",
+      "data_freshness_warning": false,
+      "file": "history/2026-12-16-premarket.json",
+      "dynamic_headline": "Fed/rates leads a mixed and wait-and-see pre-market setup.",
+      "dynamic_headline_zh": "",
+      "market_summary": "The pre-market setup is mixed and wait-and-see, based on 1882 articles from Yahoo Finance, Nasdaq, TradingView, Seeking Alpha, The Motley Fool. The dominant theme is macro, with 791 macro items, 531 company items, 498 industry items, and 62 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+      "market_summary_zh": "",
+      "event_count": 10,
+      "avg_impact": 74.0
+    },
     {
       "date": "2026-12-16",
       "report_type": "close",
@@ -13,22 +29,6 @@
       "dynamic_headline": "Fed/rates leads a cautious to risk-off completed US equity session.",
       "dynamic_headline_zh": "",
       "market_summary": "The completed US equity session is cautious to risk-off, based on 1871 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, Reuters. The dominant theme is macro, with 853 macro items, 554 company items, 401 industry items, and 63 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-      "market_summary_zh": "",
-      "event_count": 10,
-      "avg_impact": 74.0
-    },
-    {
-      "date": "2026-12-16",
-      "report_type": "premarket",
-      "report_label": "Pre-Market Brief",
-      "generated_at": "2026-12-16T06:07:00.567557+00:00",
-      "market_session": "US Pre-Market",
-      "source_window": "Previous 24 hours through the pre-market cutoff",
-      "data_freshness_warning": false,
-      "file": "history/2026-12-16-premarket.json",
-      "dynamic_headline": "Fed/rates leads a cautious to risk-off pre-market setup.",
-      "dynamic_headline_zh": "",
-      "market_summary": "The pre-market setup is cautious to risk-off, based on 1671 articles from Yahoo Finance, TradingView, The Motley Fool, Seeking Alpha, Reuters. The dominant theme is macro, with 745 macro items, 487 company items, 389 industry items, and 50 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
       "market_summary_zh": "",
       "event_count": 10,
       "avg_impact": 74.0

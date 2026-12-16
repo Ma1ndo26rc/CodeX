@@ -1,17 +1,17 @@
 {
-  "market_summary": "The completed US equity session is cautious to risk-off, based on 1871 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, Reuters. The dominant theme is macro, with 853 macro items, 554 company items, 401 industry items, and 63 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (257), inflation (153), oil/energy (98), growth/jobs (25). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is cautious to risk-off: 209 positive, 265 negative, and 1397 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The pre-market setup is mixed and wait-and-see, based on 1882 articles from Yahoo Finance, Nasdaq, TradingView, Seeking Alpha, The Motley Fool. The dominant theme is macro, with 791 macro items, 531 company items, 498 industry items, and 62 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (208), inflation (119), oil/energy (108), growth/jobs (15). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is mixed and wait-and-see: 239 positive, 220 negative, and 1423 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
-    {
-      "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
-      "summary": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases next year.",
-      "impact_score": 83.5,
-      "sentiment_score": 0.03
-    },
     {
       "title": "Stocks fall with energy shares, US Treasury yields dip - Reuters",
       "summary": "Stocks fall with energy shares, US Treasury yields dip Reuters",
+      "impact_score": 83.0,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
+      "summary": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced Reuters",
       "impact_score": 83.0,
       "sentiment_score": -0.35
     },
@@ -22,34 +22,34 @@
       "sentiment_score": -0.35
     },
     {
+      "title": "U.S. Treasury Yields Mixed After U.S. Economic Data; Eurozone Yields Fall - WSJ",
+      "summary": "U.S. Treasury Yields Mixed After U.S. Economic Data; Eurozone Yields Fall WSJ",
+      "impact_score": 82.6,
+      "sentiment_score": -0.35
+    },
+    {
       "title": "Gold price can fall further on the back of US Fed rate hikes - Edward Nana Yaw Koranteng warns - Business & Financial Times",
       "summary": "Gold price can fall further on the back of US Fed rate hikes - Edward Nana Yaw Koranteng warns Business & Financial Times",
       "impact_score": 82.1,
       "sentiment_score": -0.35
     },
     {
-      "title": "Why Jensen Huang’s Battle for Survival Is Hurting Nvidia Stock",
-      "summary": "Why Jensen Huang’s Battle for Survival Is Hurting Nvidia Stock Barron's",
-      "impact_score": 81.6,
-      "sentiment_score": -0.02
-    },
-    {
-      "title": "Why Broadcom Is a Top AI Stock for 2027",
-      "summary": "Why Broadcom Is a Top AI Stock for 2027 Nasdaq",
-      "impact_score": 81.5,
-      "sentiment_score": 0.08
-    },
-    {
-      "title": "Fed's Williams says 'some further' policy tightening likely in 2027 - Reuters",
-      "summary": "Fed's Williams says 'some further' policy tightening likely in 2027 Reuters",
-      "impact_score": 81.0,
+      "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+      "summary": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
+      "impact_score": 81.2,
       "sentiment_score": -0.35
     },
     {
-      "title": "Oil Rebounds After Tuesday’s Losses Amid Gulf Shipping Threats",
-      "summary": "Oil Rebounds After Tuesday’s Losses Amid Gulf Shipping Threats WSJ",
-      "impact_score": 80.3,
-      "sentiment_score": -0.16
+      "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead - MarketWatch",
+      "summary": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead MarketWatch",
+      "impact_score": 80.9,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "After Six Years of Bond Losses, 5% Yields Lure Wall Street Back - Bloomberg",
+      "summary": "After Six Years of Bond Losses, 5% Yields Lure Wall Street Back Bloomberg",
+      "impact_score": 80.7,
+      "sentiment_score": -0.35
     }
   ],
   "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
