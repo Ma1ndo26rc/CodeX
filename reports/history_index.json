@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-17T02:11:53.452107+00:00",
+  "generated_at": "2026-12-17T18:00:48.621609+00:00",
   "reports": [
+    {
+      "date": "2026-12-17",
+      "report_type": "premarket",
+      "report_label": "Pre-Market Brief",
+      "generated_at": "2026-12-17T18:00:44.325317+00:00",
+      "market_session": "US Pre-Market",
+      "source_window": "Previous 24 hours through the pre-market cutoff",
+      "data_freshness_warning": false,
+      "file": "history/2026-12-17-premarket.json",
+      "dynamic_headline": "Fed/rates leads a constructive but selective pre-market setup.",
+      "dynamic_headline_zh": "",
+      "market_summary": "The pre-market setup is constructive but selective, based on 1857 articles from Yahoo Finance, Nasdaq, Seeking Alpha, TradingView, 24/7 Wall St.. The dominant theme is macro, with 807 macro items, 591 company items, 385 industry items, and 74 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+      "market_summary_zh": "",
+      "event_count": 10,
+      "avg_impact": 72.4
+    },
     {
       "date": "2026-12-17",
       "report_type": "close",
