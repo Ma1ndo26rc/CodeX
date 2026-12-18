@@ -1,55 +1,55 @@
 {
-  "market_summary": "The completed US equity session is constructive but selective, based on 1849 articles from Yahoo Finance, Nasdaq, Seeking Alpha, The Motley Fool, TradingView. The dominant theme is macro, with 785 macro items, 568 company items, 403 industry items, and 93 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (183), inflation (113), oil/energy (101), growth/jobs (26). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is constructive but selective: 316 positive, 159 negative, and 1374 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The pre-market setup is constructive but selective, based on 1833 articles from Yahoo Finance, Nasdaq, Seeking Alpha, TradingView, The Motley Fool. The dominant theme is macro, with 802 macro items, 501 company items, 449 industry items, and 81 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (183), inflation (106), oil/energy (100), growth/jobs (30). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is constructive but selective: 301 positive, 197 negative, and 1335 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-      "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-      "impact_score": 81.0,
-      "sentiment_score": 0.03
+      "title": "FTSE 100 gains as banks, energy shares lead advance",
+      "summary": "FTSE 100 gains as banks, energy shares lead advance Reuters",
+      "impact_score": 85.7,
+      "sentiment_score": 0.16
     },
     {
-      "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains - CNBC",
-      "summary": "Gold rises from two-week low as dollar eases, Fed outlook caps gains CNBC",
-      "impact_score": 80.1,
-      "sentiment_score": 0.35
+      "title": "Dollar Firms on Hawkish Fed President Williams",
+      "summary": "Dollar Firms on Hawkish Fed President Williams Nasdaq",
+      "impact_score": 83.8,
+      "sentiment_score": -0.55
     },
     {
-      "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains - Reuters",
-      "summary": "Gold rises from two-week low as dollar eases, Fed outlook caps gains Reuters",
-      "impact_score": 80.1,
-      "sentiment_score": 0.35
-    },
-    {
-      "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-      "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
-      "impact_score": 79.5,
-      "sentiment_score": 0.35
-    },
-    {
-      "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Yahoo Finance",
-      "summary": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt Yahoo Finance",
-      "impact_score": 79.4,
+      "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Reuters",
+      "summary": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt Reuters",
+      "impact_score": 83.0,
       "sentiment_score": -0.35
     },
     {
-      "title": "Emerging markets lose their shine as Fed tests two-year rally - Reuters",
-      "summary": "Emerging markets lose their shine as Fed tests two-year rally Reuters",
-      "impact_score": 78.1,
-      "sentiment_score": 0.35
+      "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote - Bloomberg",
+      "summary": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote Bloomberg",
+      "impact_score": 82.7,
+      "sentiment_score": -0.35
     },
     {
-      "title": "US appeals court overturns $525 million patent verdict against Amazon - Reuters",
-      "summary": "US appeals court overturns $525 million patent verdict against Amazon Reuters",
-      "impact_score": 78.1,
-      "sentiment_score": 0.35
+      "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall - WSJ",
+      "summary": "U.S. Treasury Yields Little Changed, European Bond Yields Fall WSJ",
+      "impact_score": 82.6,
+      "sentiment_score": -0.35
     },
     {
-      "title": "Crude oil caps biggest two-day gain in three months as Iran ramps up attacks on shipping",
-      "summary": "Crude oil caps biggest two-day gain in three months as Iran ramps up attacks on shipping Seeking Alpha",
-      "impact_score": 77.5,
-      "sentiment_score": 0.16
+      "title": "Microsoft Stock Named Top Large-Cap Pick For 2027",
+      "summary": "Microsoft Stock Named Top Large-Cap Pick For 2027 Investor's Business Daily",
+      "impact_score": 81.5,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+      "summary": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow WSJ",
+      "impact_score": 81.0,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters",
+      "summary": "Gold set for second weekly fall as hawkish Fed keeps investors wary Reuters",
+      "impact_score": 81.0,
+      "sentiment_score": -0.35
     }
   ],
   "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
