@@ -1,56 +1,56 @@
 {
-  "market_summary": "The completed US equity session is constructive but selective, based on 1777 articles from Yahoo Finance, Nasdaq, TradingView, Seeking Alpha, The Motley Fool. The dominant theme is macro, with 726 macro items, 533 company items, 439 industry items, and 79 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from oil/energy, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (155), inflation (112), oil/energy (86), growth/jobs (23). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is constructive but selective: 310 positive, 165 negative, and 1302 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The pre-market setup is constructive but selective, based on 1805 articles from Yahoo Finance, Nasdaq, TradingView, Seeking Alpha, The Motley Fool. The dominant theme is macro, with 783 macro items, 540 company items, 412 industry items, and 70 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (182), inflation (160), oil/energy (82), growth/jobs (27). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is constructive but selective: 246 positive, 187 negative, and 1372 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote - Bloomberg",
-      "summary": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote Bloomberg",
-      "impact_score": 82.7,
-      "sentiment_score": -0.35
+      "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+      "impact_score": 83.9,
+      "sentiment_score": -0.25
     },
     {
-      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters",
-      "summary": "Gold set for second weekly fall as hawkish Fed keeps investors wary Reuters",
-      "impact_score": 81.0,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary - CNBC",
-      "summary": "Gold set for second weekly fall as hawkish Fed keeps investors wary CNBC",
-      "impact_score": 81.0,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning - CNBC",
-      "summary": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning CNBC",
-      "impact_score": 81.0,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Stocks close higher for third day but Micron weighs on chip rally",
-      "summary": "Stocks close higher for third day but Micron weighs on chip rally Reuters",
-      "impact_score": 80.1,
-      "sentiment_score": 0.4
-    },
-    {
-      "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "summary": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
-      "impact_score": 79.3,
+      "title": "The Mighty Dollar Will Dent Corporate Profits - WSJ",
+      "summary": "The Mighty Dollar Will Dent Corporate Profits WSJ",
+      "impact_score": 79.7,
       "sentiment_score": 0.35
     },
     {
-      "title": "Alliant Energy Corporation Enters into Fifth Amendment to Master Credit Agreement",
-      "summary": "Alliant Energy Corporation Enters into Fifth Amendment to Master Credit Agreement Nasdaq",
-      "impact_score": 78.5,
+      "title": "Dollar nudges down as market awaits inflation data, minutes later this week - CNBC",
+      "summary": "Dollar nudges down as market awaits inflation data, minutes later this week CNBC",
+      "impact_score": 79.2,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Anthropic, Microsoft, CoreWeave, AST SpaceMobile, Vistra, X-Energy, and More Stocks That Explain Today’s Market",
+      "summary": "Anthropic, Microsoft, CoreWeave, AST SpaceMobile, Vistra, X-Energy, and More Stocks That Explain Today’s Market Barron's",
+      "impact_score": 79.0,
       "sentiment_score": 0.03
     },
     {
-      "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
-      "summary": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally Reuters",
-      "impact_score": 78.1,
-      "sentiment_score": 0.35
+      "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
+      "summary": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans Bloomberg.com",
+      "impact_score": 76.6,
+      "sentiment_score": -0.25
+    },
+    {
+      "title": "Silver edges lower amid Federal Reserve policy tightening and shifting interest rate outlook",
+      "summary": "Silver edges lower amid Federal Reserve policy tightening and shifting interest rate outlook Traders Union",
+      "impact_score": 75.7,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
+      "impact_score": 75.0,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA)",
+      "summary": "Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA) Seeking Alpha",
+      "impact_score": 74.2,
+      "sentiment_score": -0.55
     }
   ],
-  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: oil/energy, Fed/rates, inflation, growth/jobs"
+  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
 }
