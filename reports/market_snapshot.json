@@ -1,37 +1,37 @@
 {
-  "as_of": "2026-12-22T03:18:50.042460",
+  "as_of": "2026-12-22T19:38:10.144845",
   "items": [
     {
       "name": "SPY",
       "symbol": "SPY",
-      "price": 731.48,
-      "change": 12.34,
-      "change_pct": 1.716,
-      "market_time": 1797886800
+      "price": 727.67,
+      "change": 0.28,
+      "change_pct": 0.038,
+      "market_time": 1797968289
     },
     {
       "name": "QQQ",
       "symbol": "QQQ",
-      "price": 677.99,
-      "change": 10.6,
-      "change_pct": 1.588,
-      "market_time": 1797886801
+      "price": 668.22,
+      "change": -9.68,
+      "change_pct": -1.428,
+      "market_time": 1797968288
     },
     {
       "name": "DOW",
       "symbol": "DIA",
-      "price": 497.38,
-      "change": 7.15,
-      "change_pct": 1.458,
-      "market_time": 1797886800
+      "price": 496.5,
+      "change": 1.16,
+      "change_pct": 0.234,
+      "market_time": 1797968289
     },
     {
       "name": "VIX",
       "symbol": "^VIX",
-      "price": 17.0,
-      "change": -0.39,
-      "change_pct": -2.243,
-      "market_time": 1797887701
+      "price": 17.44,
+      "change": 0.44,
+      "change_pct": 2.588,
+      "market_time": 1797967381
     }
   ]
 }
