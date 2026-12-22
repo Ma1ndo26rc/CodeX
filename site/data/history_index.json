@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-22T03:14:19.135641+00:00",
+  "generated_at": "2026-12-22T19:34:12.600977+00:00",
   "reports": [
+    {
+      "date": "2026-12-22",
+      "report_type": "premarket",
+      "report_label": "Pre-Market Brief",
+      "generated_at": "2026-12-22T19:34:08.653865+00:00",
+      "market_session": "US Pre-Market",
+      "source_window": "Previous 24 hours through the pre-market cutoff",
+      "data_freshness_warning": false,
+      "file": "history/2026-12-22-premarket.json",
+      "dynamic_headline": "Fed/rates leads a mixed and wait-and-see pre-market setup.",
+      "dynamic_headline_zh": "",
+      "market_summary": "The pre-market setup is mixed and wait-and-see, based on 1871 articles from Yahoo Finance, Nasdaq, Seeking Alpha, TradingView, The Motley Fool. The dominant theme is macro, with 798 macro items, 564 company items, 439 industry items, and 70 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+      "market_summary_zh": "",
+      "event_count": 10,
+      "avg_impact": 71
+    },
     {
       "date": "2026-12-22",
       "report_type": "close",

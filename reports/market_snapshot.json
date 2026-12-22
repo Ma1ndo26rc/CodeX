@@ -1,37 +1,37 @@
 {
-  "as_of": "2026-12-22T03:14:12.057578",
+  "as_of": "2026-12-22T19:34:04.983601",
   "items": [
     {
       "name": "SPY",
       "symbol": "SPY",
-      "price": 731.48,
-      "change": 12.34,
-      "change_pct": 1.716,
-      "market_time": 1797886800
+      "price": 727.43,
+      "change": 0.04,
+      "change_pct": 0.005,
+      "market_time": 1797968042
     },
     {
       "name": "QQQ",
       "symbol": "QQQ",
-      "price": 677.99,
-      "change": 10.6,
-      "change_pct": 1.588,
-      "market_time": 1797886801
+      "price": 667.795,
+      "change": -10.105,
+      "change_pct": -1.491,
+      "market_time": 1797968042
     },
     {
       "name": "VIX",
       "symbol": "^VIX",
-      "price": 17.0,
-      "change": -0.39,
-      "change_pct": -2.243,
-      "market_time": 1797887701
+      "price": 17.44,
+      "change": 0.44,
+      "change_pct": 2.588,
+      "market_time": 1797967141
     },
     {
       "name": "10Y Yield",
       "symbol": "^TNX",
-      "price": 5.01,
-      "change": 0.003,
-      "change_pct": 0.623,
-      "market_time": 1797883192
+      "price": 5.009,
+      "change": -0.0,
+      "change_pct": -0.02,
+      "market_time": 1797967144
     }
   ]
 }
