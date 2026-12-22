@@ -1,13 +1,37 @@
 {
-  "market_summary": "The pre-market setup is constructive but selective, based on 1805 articles from Yahoo Finance, Nasdaq, TradingView, Seeking Alpha, The Motley Fool. The dominant theme is macro, with 783 macro items, 540 company items, 412 industry items, and 70 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (182), inflation (160), oil/energy (82), growth/jobs (27). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is constructive but selective: 246 positive, 187 negative, and 1372 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The completed US equity session is mixed and wait-and-see, based on 1837 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, Seeking Alpha. The dominant theme is macro, with 778 macro items, 543 company items, 434 industry items, and 82 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (202), inflation (155), oil/energy (87), growth/jobs (18). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is mixed and wait-and-see: 221 positive, 198 negative, and 1418 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
+    {
+      "title": "Oil holds steady as Middle East risks offset rising supply",
+      "summary": "Oil holds steady as Middle East risks offset rising supply Reuters",
+      "impact_score": 80.8,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Rupee weighed down by fading inflows, oil pressures and waning momentum",
+      "summary": "Rupee weighed down by fading inflows, oil pressures and waning momentum Reuters",
+      "impact_score": 80.8,
+      "sentiment_score": -0.16
+    },
+    {
+      "title": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters",
+      "summary": "Wall Street and oil gain as investors eye AI, inflation risks Reuters",
+      "impact_score": 80.5,
+      "sentiment_score": 0.35
+    },
     {
       "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
       "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-      "impact_score": 83.9,
-      "sentiment_score": -0.25
+      "impact_score": 80.3,
+      "sentiment_score": 0.35
+    },
+    {
+      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+      "impact_score": 80.1,
+      "sentiment_score": 0.03
     },
     {
       "title": "The Mighty Dollar Will Dent Corporate Profits - WSJ",
@@ -16,40 +40,16 @@
       "sentiment_score": 0.35
     },
     {
-      "title": "Dollar nudges down as market awaits inflation data, minutes later this week - CNBC",
-      "summary": "Dollar nudges down as market awaits inflation data, minutes later this week CNBC",
-      "impact_score": 79.2,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Anthropic, Microsoft, CoreWeave, AST SpaceMobile, Vistra, X-Energy, and More Stocks That Explain Today’s Market",
-      "summary": "Anthropic, Microsoft, CoreWeave, AST SpaceMobile, Vistra, X-Energy, and More Stocks That Explain Today’s Market Barron's",
-      "impact_score": 79.0,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
-      "summary": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans Bloomberg.com",
-      "impact_score": 76.6,
+      "title": "Gold hits near three-week low; U.S. inflation data in focus",
+      "summary": "Gold hits near three-week low; U.S. inflation data in focus CNBC",
+      "impact_score": 79.5,
       "sentiment_score": -0.25
     },
     {
-      "title": "Silver edges lower amid Federal Reserve policy tightening and shifting interest rate outlook",
-      "summary": "Silver edges lower amid Federal Reserve policy tightening and shifting interest rate outlook Traders Union",
-      "impact_score": 75.7,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
-      "impact_score": 75.0,
+      "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood - Yahoo Finance",
+      "summary": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood Yahoo Finance",
+      "impact_score": 79.4,
       "sentiment_score": -0.35
-    },
-    {
-      "title": "Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA)",
-      "summary": "Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA) Seeking Alpha",
-      "impact_score": 74.2,
-      "sentiment_score": -0.55
     }
   ],
   "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"

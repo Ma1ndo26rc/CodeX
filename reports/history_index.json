@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-21T21:18:05.708218+00:00",
+  "generated_at": "2026-12-22T03:18:58.190761+00:00",
   "reports": [
+    {
+      "date": "2026-12-22",
+      "report_type": "close",
+      "report_label": "Market Close Brief",
+      "generated_at": "2026-12-22T03:18:53.769176+00:00",
+      "market_session": "US Market Close",
+      "source_window": "Previous 24 hours through the market close cutoff",
+      "data_freshness_warning": false,
+      "file": "history/2026-12-22-close.json",
+      "dynamic_headline": "Fed/rates leads a mixed and wait-and-see completed US equity session.",
+      "dynamic_headline_zh": "",
+      "market_summary": "The completed US equity session is mixed and wait-and-see, based on 1837 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, Seeking Alpha. The dominant theme is macro, with 778 macro items, 543 company items, 434 industry items, and 82 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+      "market_summary_zh": "",
+      "event_count": 10,
+      "avg_impact": 71.8
+    },
     {
       "date": "2026-12-21",
       "report_type": "premarket",
