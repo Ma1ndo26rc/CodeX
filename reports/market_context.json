@@ -1,8 +1,26 @@
 {
-  "market_summary": "The pre-market setup is mixed and wait-and-see, based on 1871 articles from Yahoo Finance, Nasdaq, Seeking Alpha, TradingView, The Motley Fool. The dominant theme is macro, with 791 macro items, 566 company items, 440 industry items, and 74 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (213), inflation (143), oil/energy (105), growth/jobs (12). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is mixed and wait-and-see: 219 positive, 253 negative, and 1399 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The completed US equity session is cautious to risk-off, based on 1703 articles from Yahoo Finance, Nasdaq, Seeking Alpha, TradingView, The Motley Fool. The dominant theme is macro, with 737 macro items, 498 company items, 413 industry items, and 55 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (193), inflation (124), oil/energy (110), growth/jobs (14). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is cautious to risk-off: 172 positive, 271 negative, and 1260 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
+    {
+      "title": "Oil prices fall slightly after Trump says no Iran attack plan",
+      "summary": "Oil prices fall slightly after Trump says no Iran attack plan Reuters",
+      "impact_score": 87.2,
+      "sentiment_score": -0.16
+    },
+    {
+      "title": "Nvidia AI chips found in Iranian drones used against US forces: Report",
+      "summary": "Nvidia AI chips found in Iranian drones used against US forces: Report Firstpost",
+      "impact_score": 84.4,
+      "sentiment_score": 0.06
+    },
+    {
+      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg.com",
+      "summary": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks Bloomberg.com",
+      "impact_score": 81.1,
+      "sentiment_score": -0.35
+    },
     {
       "title": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices - Yahoo Finance",
       "summary": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices Yahoo Finance",
@@ -10,9 +28,15 @@
       "sentiment_score": 0.35
     },
     {
-      "title": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters",
-      "summary": "Wall Street and oil gain as investors eye AI, inflation risks Reuters",
-      "impact_score": 78.5,
+      "title": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027",
+      "summary": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027 WSJ",
+      "impact_score": 80.3,
+      "sentiment_score": 0.16
+    },
+    {
+      "title": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027 - WSJ",
+      "summary": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027 WSJ",
+      "impact_score": 80.0,
       "sentiment_score": 0.35
     },
     {
@@ -22,34 +46,10 @@
       "sentiment_score": 0.35
     },
     {
-      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-      "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
-      "impact_score": 77.7,
-      "sentiment_score": 0.35
-    },
-    {
-      "title": "Fed raises rates again under Warsh after cuts, war and inflation",
-      "summary": "Fed raises rates again under Warsh after cuts, war and inflation qz.com",
-      "impact_score": 75.7,
-      "sentiment_score": -0.25
-    },
-    {
-      "title": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
-      "summary": "Chip stocks fall after House passes bill tightening AI export controls CNBC",
-      "impact_score": 75.3,
+      "title": "US stocks fall on AI chip crackdown as oil rallies - Yahoo Finance Singapore",
+      "summary": "US stocks fall on AI chip crackdown as oil rallies Yahoo Finance Singapore",
+      "impact_score": 75.8,
       "sentiment_score": -0.35
-    },
-    {
-      "title": "Oil prices up more than 3% on escalating Middle East attacks",
-      "summary": "Oil prices up more than 3% on escalating Middle East attacks The Lufkin Daily News",
-      "impact_score": 75.2,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’",
-      "summary": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’ Bloomberg.com",
-      "impact_score": 75.0,
-      "sentiment_score": -0.16
     }
   ],
   "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
