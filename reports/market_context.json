@@ -1,19 +1,31 @@
 {
-  "market_summary": "The completed US equity session is cautious to risk-off, based on 1703 articles from Yahoo Finance, Nasdaq, Seeking Alpha, TradingView, The Motley Fool. The dominant theme is macro, with 737 macro items, 498 company items, 413 industry items, and 55 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (193), inflation (124), oil/energy (110), growth/jobs (14). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is cautious to risk-off: 172 positive, 271 negative, and 1260 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The pre-market setup is mixed and wait-and-see, based on 1809 articles from Yahoo Finance, Nasdaq, TradingView, Seeking Alpha, The Motley Fool. The dominant theme is macro, with 807 macro items, 510 company items, 420 industry items, and 72 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from inflation, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around inflation (215), Fed/rates (187), oil/energy (120), growth/jobs (23). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is mixed and wait-and-see: 222 positive, 209 negative, and 1378 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Oil prices fall slightly after Trump says no Iran attack plan",
-      "summary": "Oil prices fall slightly after Trump says no Iran attack plan Reuters",
-      "impact_score": 87.2,
-      "sentiment_score": -0.16
+      "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+      "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+      "impact_score": 83.8,
+      "sentiment_score": -0.25
     },
     {
-      "title": "Nvidia AI chips found in Iranian drones used against US forces: Report",
-      "summary": "Nvidia AI chips found in Iranian drones used against US forces: Report Firstpost",
-      "impact_score": 84.4,
-      "sentiment_score": 0.06
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "impact_score": 81.6,
+      "sentiment_score": -0.26
+    },
+    {
+      "title": "Bank of Canada reached a clear consensus to cut interest rate to reduce inflation risk, deliberations show",
+      "summary": "Bank of Canada reached a clear consensus to cut interest rate to reduce inflation risk, deliberations show Yahoo Finance",
+      "impact_score": 81.5,
+      "sentiment_score": -0.25
+    },
+    {
+      "title": "Gold drops as U.S. data bolsters case for Fed rate hikes - CNBC",
+      "summary": "Gold drops as U.S. data bolsters case for Fed rate hikes CNBC",
+      "impact_score": 81.2,
+      "sentiment_score": -0.35
     },
     {
       "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg.com",
@@ -22,35 +34,23 @@
       "sentiment_score": -0.35
     },
     {
-      "title": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices - Yahoo Finance",
-      "summary": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices Yahoo Finance",
-      "impact_score": 80.5,
+      "title": "Exclusive-Russia's oil and gas revenue seen at six-year low despite price surge - Yahoo Finance UK",
+      "summary": "Exclusive-Russia's oil and gas revenue seen at six-year low despite price surge Yahoo Finance UK",
+      "impact_score": 81.1,
       "sentiment_score": 0.35
     },
     {
-      "title": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027",
-      "summary": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027 WSJ",
-      "impact_score": 80.3,
-      "sentiment_score": 0.16
-    },
-    {
-      "title": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027 - WSJ",
-      "summary": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027 WSJ",
-      "impact_score": 80.0,
-      "sentiment_score": 0.35
-    },
-    {
-      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-      "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
-      "impact_score": 78.3,
-      "sentiment_score": 0.35
-    },
-    {
-      "title": "US stocks fall on AI chip crackdown as oil rallies - Yahoo Finance Singapore",
-      "summary": "US stocks fall on AI chip crackdown as oil rallies Yahoo Finance Singapore",
-      "impact_score": 75.8,
+      "title": "Gold falls as US rate-hike bets persist despite soft inflation data - Reuters",
+      "summary": "Gold falls as US rate-hike bets persist despite soft inflation data Reuters",
+      "impact_score": 81.0,
       "sentiment_score": -0.35
+    },
+    {
+      "title": "Dollar gains as inflation, growth data back Fed hike bets - CNBC",
+      "summary": "Dollar gains as inflation, growth data back Fed hike bets CNBC",
+      "impact_score": 80.3,
+      "sentiment_score": 0.35
     }
   ],
-  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
+  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: inflation, oil/energy, Fed/rates, growth/jobs"
 }
