@@ -1,18 +1,24 @@
 {
-  "market_summary": "The completed US equity session is constructive but selective, based on 1812 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, Seeking Alpha. The dominant theme is macro, with 801 macro items, 529 company items, 411 industry items, and 71 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from inflation, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around inflation (207), Fed/rates (182), oil/energy (107), growth/jobs (25). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is constructive but selective: 246 positive, 177 negative, and 1389 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The pre-market setup is constructive but selective, based on 1795 articles from Yahoo Finance, Nasdaq, TradingView, Seeking Alpha, The Motley Fool. The dominant theme is macro, with 759 macro items, 574 company items, 374 industry items, and 88 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (192), inflation (125), oil/energy (93), growth/jobs (28). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is constructive but selective: 245 positive, 171 negative, and 1379 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
       "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts - Bloomberg.com",
       "summary": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts Bloomberg.com",
-      "impact_score": 83.0,
+      "impact_score": 82.7,
       "sentiment_score": -0.35
     },
     {
-      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg.com",
-      "summary": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks Bloomberg.com",
-      "impact_score": 81.1,
+      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
+      "summary": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path Bloomberg.com",
+      "impact_score": 81.8,
+      "sentiment_score": 0.35
+    },
+    {
+      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - CNBC",
+      "summary": "Gold heads for third straight weekly loss on Fed rate hike concerns CNBC",
+      "impact_score": 81.2,
       "sentiment_score": -0.35
     },
     {
@@ -22,35 +28,29 @@
       "sentiment_score": 0.35
     },
     {
-      "title": "Dollar gains as inflation, growth data back Fed hike bets - CNBC",
-      "summary": "Dollar gains as inflation, growth data back Fed hike bets CNBC",
-      "impact_score": 80.3,
+      "title": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
+      "summary": "Dollar gains as inflation, growth data back Fed hike bets Reuters",
+      "impact_score": 80.1,
       "sentiment_score": 0.35
     },
     {
-      "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
-      "summary": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action SRN News",
-      "impact_score": 80.2,
-      "sentiment_score": -0.1
-    },
-    {
-      "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
-      "summary": "Gold subdued as US inflation data fuels Fed rate hike bets The Economic Times",
-      "impact_score": 79.2,
-      "sentiment_score": -0.8
-    },
-    {
-      "title": "Biggest problem isn't China, it's the Fed, says Trump over rate hikes",
-      "summary": "Biggest problem isn't China, it's the Fed, says Trump over rate hikes Business Standard",
-      "impact_score": 79.2,
-      "sentiment_score": -0.55
-    },
-    {
-      "title": "Wall Street gains, oil dips after US inflation report - Reuters",
-      "summary": "Wall Street gains, oil dips after US inflation report Reuters",
-      "impact_score": 78.5,
+      "title": "Oil slips as Trump eases Iran fears, but set for big annual gain - Reuters",
+      "summary": "Oil slips as Trump eases Iran fears, but set for big annual gain Reuters",
+      "impact_score": 79.1,
       "sentiment_score": 0.35
+    },
+    {
+      "title": "She’ll Sell Half Her $120,000 of Walmart Stock on December 31 and the Other Half on January 4. Those Few Days Will Cut a 71-Year-Old’s Federal Tax by About $5,600 - Yahoo Finance",
+      "summary": "She’ll Sell Half Her $120,000 of Walmart Stock on December 31 and the Other Half on January 4. Those Few Days Will Cut a 71-Year-Old’s Federal Tax by About $5,600 Yahoo Finance",
+      "impact_score": 78.9,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+      "summary": "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.",
+      "impact_score": 77.1,
+      "sentiment_score": -0.35
     }
   ],
-  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: inflation, Fed/rates, oil/energy, growth/jobs"
+  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
 }
