@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:22:38.847606",
+  "updated_at": "2026-12-24T19:07:42.165335",
   "series": {
     "SPY": [
       {
@@ -1567,6 +1567,12 @@
         "symbol": "SPY",
         "price": 734.44,
         "change_pct": 0.405
+      },
+      {
+        "time": "2026-12-24T19:07:41.882019",
+        "symbol": "SPY",
+        "price": 740.23,
+        "change_pct": 1.582
       }
     ],
     "QQQ": [
@@ -3135,6 +3141,12 @@
         "symbol": "QQQ",
         "price": 677.26,
         "change_pct": -0.108
+      },
+      {
+        "time": "2026-12-24T19:07:41.882019",
+        "symbol": "QQQ",
+        "price": 680.84,
+        "change_pct": 1.741
       }
     ],
     "VIX": [
@@ -4703,6 +4715,12 @@
         "symbol": "^VIX",
         "price": 15.68,
         "change_pct": -9.625
+      },
+      {
+        "time": "2026-12-24T19:07:41.882019",
+        "symbol": "^VIX",
+        "price": 14.82,
+        "change_pct": -5.485
       }
     ],
     "10Y Yield": [
@@ -6271,6 +6289,12 @@
         "symbol": "^TNX",
         "price": 5.028,
         "change_pct": 0.339
+      },
+      {
+        "time": "2026-12-24T19:07:41.882019",
+        "symbol": "^TNX",
+        "price": 5.03,
+        "change_pct": 0.04
       }
     ]
   }
