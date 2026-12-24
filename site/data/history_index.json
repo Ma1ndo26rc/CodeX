@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-23T19:14:49.336356+00:00",
+  "generated_at": "2026-12-24T02:22:45.582047+00:00",
   "reports": [
+    {
+      "date": "2026-12-24",
+      "report_type": "close",
+      "report_label": "Market Close Brief",
+      "generated_at": "2026-12-24T02:22:41.901782+00:00",
+      "market_session": "US Market Close",
+      "source_window": "Previous 24 hours through the market close cutoff",
+      "data_freshness_warning": false,
+      "file": "history/2026-12-24-close.json",
+      "dynamic_headline": "inflation leads a constructive but selective completed US equity session.",
+      "dynamic_headline_zh": "",
+      "market_summary": "The completed US equity session is constructive but selective, based on 1808 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, Seeking Alpha. The dominant theme is macro, with 798 macro items, 526 company items, 413 industry items, and 71 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+      "market_summary_zh": "",
+      "event_count": 10,
+      "avg_impact": 72.6
+    },
     {
       "date": "2026-12-23",
       "report_type": "premarket",
