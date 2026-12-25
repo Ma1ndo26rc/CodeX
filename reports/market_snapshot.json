@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24T19:07:41.882019",
+  "as_of": "2026-12-25T02:22:18.148414",
   "items": [
     {
       "name": "SPY",
@@ -28,10 +28,10 @@
     {
       "name": "10Y Yield",
       "symbol": "^TNX",
-      "price": 5.03,
+      "price": 5.028,
       "change": 0.0,
-      "change_pct": 0.04,
-      "market_time": 1798138354
+      "change_pct": 0.0,
+      "market_time": 1798142394
     }
   ]
 }
