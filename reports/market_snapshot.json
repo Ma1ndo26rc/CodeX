@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T02:31:02.242697",
+  "as_of": "2026-12-25T18:59:55.051378",
   "items": [
     {
       "name": "SPY",
@@ -29,8 +29,8 @@
       "name": "VIX",
       "symbol": "^VIX",
       "price": 14.82,
-      "change": -0.86,
-      "change_pct": -5.485,
+      "change": 0.0,
+      "change_pct": 0.0,
       "market_time": 1798136100
     }
   ]

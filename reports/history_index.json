@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-25T02:31:10.183366+00:00",
+  "generated_at": "2026-12-25T19:00:02.960773+00:00",
   "reports": [
+    {
+      "date": "2026-12-25",
+      "report_type": "premarket",
+      "report_label": "Pre-Market Brief",
+      "generated_at": "2026-12-25T18:59:58.622786+00:00",
+      "market_session": "US Pre-Market",
+      "source_window": "Previous 24 hours through the pre-market cutoff",
+      "data_freshness_warning": false,
+      "file": "history/2026-12-25-premarket.json",
+      "dynamic_headline": "oil/energy leads a constructive but selective pre-market setup.",
+      "dynamic_headline_zh": "",
+      "market_summary": "The pre-market setup is constructive but selective, based on 1657 articles from Yahoo Finance, Nasdaq, The Motley Fool, Simply Wall St, 24/7 Wall St.. The dominant theme is macro, with 647 macro items, 527 company items, 402 industry items, and 81 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+      "market_summary_zh": "",
+      "event_count": 10,
+      "avg_impact": 71.0
+    },
     {
       "date": "2026-12-25",
       "report_type": "close",
