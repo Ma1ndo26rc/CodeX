@@ -1,13 +1,25 @@
 {
-  "market_summary": "The pre-market setup is constructive but selective, based on 1795 articles from Yahoo Finance, Nasdaq, TradingView, Seeking Alpha, The Motley Fool. The dominant theme is macro, with 759 macro items, 574 company items, 374 industry items, and 88 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (192), inflation (125), oil/energy (93), growth/jobs (28). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is constructive but selective: 245 positive, 171 negative, and 1379 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The completed US equity session is constructive but selective, based on 1774 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, Seeking Alpha. The dominant theme is macro, with 733 macro items, 579 company items, 362 industry items, and 100 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (172), inflation (107), oil/energy (81), growth/jobs (29). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is constructive but selective: 251 positive, 163 negative, and 1360 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts - Bloomberg.com",
-      "summary": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts Bloomberg.com",
-      "impact_score": 82.7,
-      "sentiment_score": -0.35
+      "title": "Lazard's 2027 Outlook Sees Lower Expectations for AI Boom, Higher Interest Rates",
+      "summary": "Lazard's 2027 Outlook Sees Lower Expectations for AI Boom, Higher Interest Rates Nasdaq",
+      "impact_score": 91.8,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Trump Dismisses Nvidia Chips in Iranian Drones - Amazon.com (NASDAQ:AMZN), NVIDIA (NASDAQ:NVDA)",
+      "summary": "Trump Dismisses Nvidia Chips in Iranian Drones - Amazon.com (NASDAQ:AMZN), NVIDIA (NASDAQ:NVDA) Benzinga",
+      "impact_score": 82.8,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+      "summary": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains Reuters",
+      "impact_score": 82.1,
+      "sentiment_score": 0.35
     },
     {
       "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
@@ -22,34 +34,22 @@
       "sentiment_score": -0.35
     },
     {
-      "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
-      "summary": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran Reuters",
+      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
+      "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters",
       "impact_score": 81.1,
       "sentiment_score": 0.35
     },
     {
-      "title": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
-      "summary": "Dollar gains as inflation, growth data back Fed hike bets Reuters",
-      "impact_score": 80.1,
+      "title": "Oil slips as Trump eases Iran fears, but set for big annual gain - CNBC",
+      "summary": "Oil slips as Trump eases Iran fears, but set for big annual gain CNBC",
+      "impact_score": 81.1,
       "sentiment_score": 0.35
     },
     {
-      "title": "Oil slips as Trump eases Iran fears, but set for big annual gain - Reuters",
-      "summary": "Oil slips as Trump eases Iran fears, but set for big annual gain Reuters",
-      "impact_score": 79.1,
-      "sentiment_score": 0.35
-    },
-    {
-      "title": "She’ll Sell Half Her $120,000 of Walmart Stock on December 31 and the Other Half on January 4. Those Few Days Will Cut a 71-Year-Old’s Federal Tax by About $5,600 - Yahoo Finance",
-      "summary": "She’ll Sell Half Her $120,000 of Walmart Stock on December 31 and the Other Half on January 4. Those Few Days Will Cut a 71-Year-Old’s Federal Tax by About $5,600 Yahoo Finance",
-      "impact_score": 78.9,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
-      "summary": "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.",
-      "impact_score": 77.1,
-      "sentiment_score": -0.35
+      "title": "Our Best Energy Ideas for 2027",
+      "summary": "Our Best Energy Ideas for 2027 Barron's",
+      "impact_score": 78.6,
+      "sentiment_score": 0.03
     }
   ],
   "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
