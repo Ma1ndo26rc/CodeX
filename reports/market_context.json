@@ -1,30 +1,36 @@
 {
-  "market_summary": "The pre-market setup is constructive but selective, based on 1657 articles from Yahoo Finance, Nasdaq, The Motley Fool, Simply Wall St, 24/7 Wall St.. The dominant theme is macro, with 647 macro items, 527 company items, 402 industry items, and 81 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from oil/energy, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (108), oil/energy (68), inflation (62), growth/jobs (23). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is constructive but selective: 204 positive, 159 negative, and 1294 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The completed US equity session is mixed and wait-and-see, based on 1553 articles from Yahoo Finance, Nasdaq, EnergyNow.com, Simply Wall St, 24/7 Wall St.. The dominant theme is macro, with 640 macro items, 445 company items, 390 industry items, and 78 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from oil/energy, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (117), oil/energy (63), inflation (62), growth/jobs (18). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is mixed and wait-and-see: 179 positive, 160 negative, and 1214 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
-      "summary": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia Nasdaq",
-      "impact_score": 81.5,
+      "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran",
+      "summary": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran WSJ",
+      "impact_score": 81.8,
+      "sentiment_score": -0.2
+    },
+    {
+      "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+      "summary": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027 Yahoo Finance",
+      "impact_score": 79.0,
+      "sentiment_score": 0.09
+    },
+    {
+      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
+      "summary": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year Reuters",
+      "impact_score": 78.3,
       "sentiment_score": 0.03
     },
     {
-      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
-      "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters",
-      "impact_score": 81.1,
-      "sentiment_score": 0.35
+      "title": "UAE markets subdued as US interest rate expectations weigh - Reuters",
+      "summary": "UAE markets subdued as US interest rate expectations weigh Reuters",
+      "impact_score": 78.3,
+      "sentiment_score": 0.03
     },
     {
-      "title": "This strategist says keep buying stocks unless the Fed hikes rates again - Yahoo Finance",
-      "summary": "This strategist says keep buying stocks unless the Fed hikes rates again Yahoo Finance",
-      "impact_score": 76.5,
-      "sentiment_score": 0.35
-    },
-    {
-      "title": "1 No-Brainer AI Memory Stock to Buy Hand Over Fist This Month",
-      "summary": "1 No-Brainer AI Memory Stock to Buy Hand Over Fist This Month Nasdaq",
-      "impact_score": 75.7,
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "impact_score": 76.2,
       "sentiment_score": 0.03
     },
     {
@@ -36,20 +42,14 @@
     {
       "title": "3 Winning AI Stocks to Double Up On for 2027 - Yahoo Finance",
       "summary": "3 Winning AI Stocks to Double Up On for 2027 Yahoo Finance",
-      "impact_score": 74.8,
+      "impact_score": 72.8,
       "sentiment_score": -0.35
     },
     {
-      "title": "Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand",
-      "summary": "Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand FXEmpire",
-      "impact_score": 73.9,
-      "sentiment_score": -0.16
-    },
-    {
-      "title": "Alliant Energy Corp. stock outperforms competitors on strong trading day - MarketWatch",
-      "summary": "Alliant Energy Corp. stock outperforms competitors on strong trading day MarketWatch",
-      "impact_score": 72.9,
-      "sentiment_score": 0.35
+      "title": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks - Yahoo Finance",
+      "summary": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks Yahoo Finance",
+      "impact_score": 71.2,
+      "sentiment_score": -0.35
     }
   ],
   "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: oil/energy, Fed/rates, inflation, growth/jobs"

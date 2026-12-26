@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-25T19:00:02.960773+00:00",
+  "generated_at": "2026-12-26T02:18:28.382943+00:00",
   "reports": [
+    {
+      "date": "2026-12-26",
+      "report_type": "close",
+      "report_label": "Market Close Brief",
+      "generated_at": "2026-12-26T02:18:23.819842+00:00",
+      "market_session": "US Market Close",
+      "source_window": "Previous 24 hours through the market close cutoff",
+      "data_freshness_warning": false,
+      "file": "history/2026-12-26-close.json",
+      "dynamic_headline": "oil/energy leads a mixed and wait-and-see completed US equity session.",
+      "dynamic_headline_zh": "",
+      "market_summary": "The completed US equity session is mixed and wait-and-see, based on 1553 articles from Yahoo Finance, Nasdaq, EnergyNow.com, Simply Wall St, 24/7 Wall St.. The dominant theme is macro, with 640 macro items, 445 company items, 390 industry items, and 78 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+      "market_summary_zh": "",
+      "event_count": 10,
+      "avg_impact": 69.4
+    },
     {
       "date": "2026-12-25",
       "report_type": "premarket",
