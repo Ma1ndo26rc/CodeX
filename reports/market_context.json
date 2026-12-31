@@ -1,55 +1,55 @@
 {
-  "market_summary": "The pre-market setup is mixed and wait-and-see, based on 1874 articles from Yahoo Finance, Nasdaq, TradingView, Seeking Alpha, The Motley Fool. The dominant theme is macro, with 853 macro items, 528 company items, 422 industry items, and 71 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (306), inflation (107), oil/energy (100), growth/jobs (29). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is mixed and wait-and-see: 202 positive, 231 negative, and 1441 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The completed US equity session is cautious to risk-off, based on 1770 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, Seeking Alpha. The dominant theme is macro, with 784 macro items, 500 company items, 419 industry items, and 67 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Slowdown Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (272), inflation (126), oil/energy (97), growth/jobs (23). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is cautious to risk-off: 163 positive, 218 negative, and 1389 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027",
-      "summary": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027 Barron's",
-      "impact_score": 87.7,
-      "sentiment_score": -0.55
+      "title": "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
+      "summary": "World shares stay down after hawkish Fed minutes, oil drops Reuters",
+      "impact_score": 83.0,
+      "sentiment_score": -0.35
     },
     {
-      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-      "impact_score": 87.5,
-      "sentiment_score": -0.55
+      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
+      "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern Reuters",
+      "impact_score": 82.1,
+      "sentiment_score": 0.35
     },
     {
-      "title": "Fed officials backed December rate hike, signaled support for future increases after inflation fight ‘stalled,’ minutes show",
-      "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.",
-      "impact_score": 87.1,
+      "title": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap - Bloomberg.com",
+      "summary": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap Bloomberg.com",
+      "impact_score": 80.7,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Dollar holds gains after Fed meeting minutes - Reuters",
+      "summary": "Dollar holds gains after Fed meeting minutes Reuters",
+      "impact_score": 80.1,
+      "sentiment_score": 0.35
+    },
+    {
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "impact_score": 79.2,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Dow Jones falls 500 points on hawkish Fed minutes, tech weakness amidst poor volumes - CNBC TV18",
+      "summary": "Dow Jones falls 500 points on hawkish Fed minutes, tech weakness amidst poor volumes CNBC TV18",
+      "impact_score": 79.2,
+      "sentiment_score": -0.35
+    },
+    {
+      "title": "Fed minutes point to more rate hikes in 2027 as US inflation stays elevated",
+      "summary": "Fed minutes point to more rate hikes in 2027 as US inflation stays elevated www.dukagjini.com",
+      "impact_score": 79.2,
       "sentiment_score": -0.8
     },
     {
-      "title": "Treasury yields inch lower as investors assess Fed minutes",
-      "summary": "Investors weighed the minutes from the Federal Reserve's December meeting.",
-      "impact_score": 83.8,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-      "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
-      "impact_score": 83.5,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading - WSJ",
-      "summary": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading WSJ",
-      "impact_score": 82.6,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts - Financial Times",
-      "summary": "Oil shocks, AI jitters and a crypto crash — 2026 in charts Financial Times",
-      "impact_score": 80.5,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains - WSJ",
-      "summary": "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains WSJ",
-      "impact_score": 80.0,
-      "sentiment_score": 0.35
+      "title": "US 10-year Treasury yield set for highest year-end close in 25 years as inflation and rate hikes drive up borrowing costs",
+      "summary": "US 10-year Treasury yield set for highest year-end close in 25 years as inflation and rate hikes drive up borrowing costs 联合早报",
+      "impact_score": 79.2,
+      "sentiment_score": -0.8
     }
   ],
   "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
