@@ -1,42 +1,36 @@
 {
-  "market_summary": "The pre-market setup is mixed and wait-and-see, based on 1822 articles from Yahoo Finance, Nasdaq, TradingView, The Motley Fool, 24/7 Wall St.. The dominant theme is macro, with 841 macro items, 506 company items, 403 industry items, and 72 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (270), inflation (162), oil/energy (161), growth/jobs (30). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is mixed and wait-and-see: 214 positive, 206 negative, and 1402 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The completed US equity session is mixed and wait-and-see, based on 1790 articles from Yahoo Finance, Nasdaq, TradingView, 24/7 Wall St., Simply Wall St. The dominant theme is macro, with 848 macro items, 501 company items, 371 industry items, and 70 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (266), oil/energy (172), inflation (159), growth/jobs (29). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is mixed and wait-and-see: 215 positive, 183 negative, and 1392 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Markets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-      "summary": "Markets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 thecanadianpressnews.ca",
-      "impact_score": 86.3,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh",
-      "summary": "Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh Yahoo Finance",
-      "impact_score": 85.2,
-      "sentiment_score": -0.55
-    },
-    {
-      "title": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh - Reuters",
-      "summary": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh Reuters",
-      "impact_score": 83.0,
+      "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
+      "summary": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran WSJ",
+      "impact_score": 82.6,
       "sentiment_score": -0.35
     },
     {
-      "title": "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
-      "summary": "World shares stay down after hawkish Fed minutes, oil drops Reuters",
-      "impact_score": 83.0,
-      "sentiment_score": -0.35
+      "title": "Oil top gainer among commodities in 2026, precious metals take a beating - Reuters",
+      "summary": "Oil top gainer among commodities in 2026, precious metals take a beating Reuters",
+      "impact_score": 80.5,
+      "sentiment_score": 0.35
     },
     {
-      "title": "Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh - Yahoo Finance",
-      "summary": "Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh Yahoo Finance",
-      "impact_score": 83.0,
-      "sentiment_score": -0.35
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+      "impact_score": 79.3,
+      "sentiment_score": 0.35
     },
     {
-      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
-      "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern Reuters",
-      "impact_score": 82.1,
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes - CNBC",
+      "summary": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes CNBC",
+      "impact_score": 79.3,
+      "sentiment_score": 0.35
+    },
+    {
+      "title": "Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years - Yahoo Finance",
+      "summary": "Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years Yahoo Finance",
+      "impact_score": 79.3,
       "sentiment_score": 0.35
     },
     {
@@ -46,10 +40,16 @@
       "sentiment_score": -0.35
     },
     {
-      "title": "Soybeans Posting New Years Eve Gains, with Bean Oil Strength",
-      "summary": "Soybeans Posting New Years Eve Gains, with Bean Oil Strength Nasdaq",
-      "impact_score": 78.8,
-      "sentiment_score": 0.16
+      "title": "Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future - Yahoo Finance",
+      "summary": "Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future Yahoo Finance",
+      "impact_score": 76.5,
+      "sentiment_score": 0.35
+    },
+    {
+      "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade. - Yahoo Finance",
+      "summary": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade. Yahoo Finance",
+      "impact_score": 76.0,
+      "sentiment_score": -0.35
     }
   ],
   "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
