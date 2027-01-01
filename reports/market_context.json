@@ -1,56 +1,56 @@
 {
-  "market_summary": "The completed US equity session is mixed and wait-and-see, based on 1790 articles from Yahoo Finance, Nasdaq, TradingView, 24/7 Wall St., Simply Wall St. The dominant theme is macro, with 848 macro items, 501 company items, 371 industry items, and 70 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from Fed/rates, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (266), oil/energy (172), inflation (159), growth/jobs (29). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is mixed and wait-and-see: 215 positive, 183 negative, and 1392 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The pre-market setup is constructive but selective, based on 1690 articles from Nasdaq, Stocktwits, Yahoo Finance, Simply Wall St, Business Insider. The dominant theme is macro, with 719 macro items, 549 company items, 362 industry items, and 60 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from oil/energy, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (168), oil/energy (139), inflation (98), growth/jobs (29). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is constructive but selective: 215 positive, 154 negative, and 1321 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
-      "summary": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran WSJ",
-      "impact_score": 82.6,
-      "sentiment_score": -0.35
-    },
-    {
-      "title": "Oil top gainer among commodities in 2026, precious metals take a beating - Reuters",
-      "summary": "Oil top gainer among commodities in 2026, precious metals take a beating Reuters",
-      "impact_score": 80.5,
-      "sentiment_score": 0.35
-    },
-    {
-      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-      "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-      "impact_score": 79.3,
-      "sentiment_score": 0.35
-    },
-    {
-      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes - CNBC",
-      "summary": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes CNBC",
-      "impact_score": 79.3,
-      "sentiment_score": 0.35
-    },
-    {
-      "title": "Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years - Yahoo Finance",
-      "summary": "Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years Yahoo Finance",
-      "impact_score": 79.3,
-      "sentiment_score": 0.35
-    },
-    {
-      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-      "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+      "summary": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? Nasdaq",
       "impact_score": 79.2,
-      "sentiment_score": -0.35
+      "sentiment_score": 0.03
     },
     {
-      "title": "Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future - Yahoo Finance",
-      "summary": "Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future Yahoo Finance",
+      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+      "impact_score": 78.3,
+      "sentiment_score": 0.35
+    },
+    {
+      "title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century - Bloomberg",
+      "summary": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century Bloomberg",
+      "impact_score": 78.0,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "The Dow’s 10 Highest Yielders Beat the Magnificent Seven by 18 Points - Yahoo Finance",
+      "summary": "The Dow’s 10 Highest Yielders Beat the Magnificent Seven by 18 Points Yahoo Finance",
       "impact_score": 76.5,
       "sentiment_score": 0.35
     },
     {
-      "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade. - Yahoo Finance",
-      "summary": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade. Yahoo Finance",
-      "impact_score": 76.0,
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "impact_score": 76.2,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "January 1, 2027: 10Y US Treasury yield on Jan 29, 2027 Prediction Market",
+      "summary": "January 1, 2027: 10Y US Treasury yield on Jan 29, 2027 Prediction Market Robinhood",
+      "impact_score": 75.5,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Brent Crude Price: $90.33 Last Close; UK Pulls Iran Staff",
+      "summary": "Brent Crude Price: $90.33 Last Close; UK Pulls Iran Staff globaloilshock.com",
+      "impact_score": 71.8,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Figma (FIG) Stock Fair Value Falls As Analysts Weigh AI Competition And Slowing Metrics - Yahoo Finance",
+      "summary": "Figma (FIG) Stock Fair Value Falls As Analysts Weigh AI Competition And Slowing Metrics Yahoo Finance",
+      "impact_score": 70.8,
       "sentiment_score": -0.35
     }
   ],
-  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: Fed/rates, oil/energy, inflation, growth/jobs"
+  "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: oil/energy, Fed/rates, inflation, growth/jobs"
 }
