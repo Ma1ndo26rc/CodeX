@@ -1,6 +1,22 @@
 {
-  "generated_at": "2027-01-01T20:17:49.228936+00:00",
+  "generated_at": "2027-01-02T02:34:34.724786+00:00",
   "reports": [
+    {
+      "date": "2027-01-02",
+      "report_type": "close",
+      "report_label": "Market Close Brief",
+      "generated_at": "2027-01-02T02:34:30.808263+00:00",
+      "market_session": "US Market Close",
+      "source_window": "Previous 24 hours through the market close cutoff",
+      "data_freshness_warning": false,
+      "file": "history/2027-01-02-close.json",
+      "dynamic_headline": "oil/energy leads a constructive but selective completed US equity session.",
+      "dynamic_headline_zh": "",
+      "market_summary": "The completed US equity session is constructive but selective, based on 1652 articles from Stocktwits, Nasdaq, Yahoo Finance, Simply Wall St, The Motley Fool. The dominant theme is macro, with 690 macro items, 524 company items, 375 industry items, and 63 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+      "market_summary_zh": "",
+      "event_count": 10,
+      "avg_impact": 69.0
+    },
     {
       "date": "2027-01-01",
       "report_type": "premarket",
