@@ -1,30 +1,36 @@
 {
-  "market_summary": "The pre-market setup is constructive but selective, based on 1690 articles from Nasdaq, Stocktwits, Yahoo Finance, Simply Wall St, Business Insider. The dominant theme is macro, with 719 macro items, 549 company items, 362 industry items, and 60 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
-  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from oil/energy, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (168), oil/energy (139), inflation (98), growth/jobs (29). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
-  "risk_summary": "Sentiment is constructive but selective: 215 positive, 154 negative, and 1321 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
+  "market_summary": "The completed US equity session is constructive but selective, based on 1413 articles from Stocktwits, Nasdaq, Yahoo Finance, Simply Wall St, The Motley Fool. The dominant theme is macro, with 578 macro items, 473 company items, 306 industry items, and 56 policy items. The tape looks more useful for identifying near-term rotation and risk appetite than for making a single directional index call.",
+  "macro_summary": "Late Cycle Markets are balancing easier policy expectations against growth and earnings risk, keeping leadership narrow and confirmation dependent. The market is taking its direction from oil/energy, with investors testing whether policy support can offset slower growth and earnings risk. Macro coverage is concentrated around Fed/rates (132), oil/energy (115), inflation (83), growth/jobs (35). The practical implication is that equity rallies may need confirmation from rates and inflation expectations; if yields rise while growth headlines weaken, risk appetite can fade quickly.",
+  "risk_summary": "Sentiment is constructive but selective: 196 positive, 157 negative, and 1060 neutral articles. My read is to avoid treating headline volume as conviction by itself; the more important signal is whether macro-sensitive and technology-sensitive stories are pointing in the same direction.",
   "top_events": [
     {
-      "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
-      "summary": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? Nasdaq",
-      "impact_score": 79.2,
+      "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+      "summary": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First. Nasdaq",
+      "impact_score": 84.0,
       "sentiment_score": 0.03
+    },
+    {
+      "title": "S. Korea ready to mobilize all resources amid fresh U.S.-Israeli strikes on Iran",
+      "summary": "S. Korea ready to mobilize all resources amid fresh U.S.-Israeli strikes on Iran Yonhap News Agency",
+      "impact_score": 80.7,
+      "sentiment_score": 0.03
+    },
+    {
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "impact_score": 80.0,
+      "sentiment_score": 0.16
+    },
+    {
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "impact_score": 79.8,
+      "sentiment_score": 0.28
     },
     {
       "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
       "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
       "impact_score": 78.3,
-      "sentiment_score": 0.35
-    },
-    {
-      "title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century - Bloomberg",
-      "summary": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century Bloomberg",
-      "impact_score": 78.0,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "The Dow’s 10 Highest Yielders Beat the Magnificent Seven by 18 Points - Yahoo Finance",
-      "summary": "The Dow’s 10 Highest Yielders Beat the Magnificent Seven by 18 Points Yahoo Finance",
-      "impact_score": 76.5,
       "sentiment_score": 0.35
     },
     {
@@ -34,22 +40,16 @@
       "sentiment_score": 0.03
     },
     {
-      "title": "January 1, 2027: 10Y US Treasury yield on Jan 29, 2027 Prediction Market",
-      "summary": "January 1, 2027: 10Y US Treasury yield on Jan 29, 2027 Prediction Market Robinhood",
-      "impact_score": 75.5,
+      "title": "3 Stocks Retail Investors Are Using To Hedge Oil Price Risk Now",
+      "summary": "3 Stocks Retail Investors Are Using To Hedge Oil Price Risk Now Yahoo Finance",
+      "impact_score": 76.2,
       "sentiment_score": 0.03
     },
     {
-      "title": "Brent Crude Price: $90.33 Last Close; UK Pulls Iran Staff",
-      "summary": "Brent Crude Price: $90.33 Last Close; UK Pulls Iran Staff globaloilshock.com",
-      "impact_score": 71.8,
-      "sentiment_score": 0.03
-    },
-    {
-      "title": "Figma (FIG) Stock Fair Value Falls As Analysts Weigh AI Competition And Slowing Metrics - Yahoo Finance",
-      "summary": "Figma (FIG) Stock Fair Value Falls As Analysts Weigh AI Competition And Slowing Metrics Yahoo Finance",
-      "impact_score": 70.8,
-      "sentiment_score": -0.35
+      "title": "TIM's Billing AI Cuts Call Handling Time by 86%",
+      "summary": "TIM's Billing AI Cuts Call Handling Time by 86% Nasdaq",
+      "impact_score": 75.9,
+      "sentiment_score": -0.16
     }
   ],
   "sector_summary": "Positive sectors/themes: Defensive and cash-generative sectors if risk appetite weakens; Negative sectors/themes: High-duration growth exposure if yields rise; Themes to watch: oil/energy, Fed/rates, inflation, growth/jobs"
